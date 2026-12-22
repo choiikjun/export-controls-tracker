@@ -23,7 +23,7 @@
     links   [label, address] pairs. The first one is the main official source.
   Set CHECKED to the day you last checked the sources.
 */
-const CHECKED = "2026-12-22";
+const CHECKED = "2026-12-23";
 
 const INDUSTRIES = {
   aero: "Aerospace and defence",
@@ -47,7 +47,7 @@ const minister = p => ["Defence Ministers", "https://www.minister.defence.gov.au
 const aph = b => ["Parliament of Australia", "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=" + b];
 
 /* Summary tab: headline and the items that need attention first. */
-const HEADLINE = "Australia's control list changes on 23 December, and a U.S. chip bill is with the President";
+const HEADLINE = "Australia's new control list is in force, and a U.S. chip bill is waiting on the President";
 const TOP = [
   { id: "au-dsgl26", text: "Check your items against the new list. It replaces the 2024 list and has 33 new controls, including advanced computing chips, quantum computing parts, chipmaking equipment and metal 3D printing." },
   { id: "us-s6088", text: "Both chambers have passed it. If it becomes law, it will require licences for advanced AI chips going to countries of concern and raise the maximum civil penalty from $300,000 to $1.2 million." },
@@ -74,16 +74,16 @@ const DATES = [
   { d: "2026-12-23", j: "US", id: "us-el-nov", text: "Last day to complete shipments already en route under the November Entity List rule" },
   { d: "2026-12-31", j: "US", id: "us-icd", text: "Applications close to become an approved integrated circuit designer" },
   { d: "2027-01-01", j: "AU", id: "au-dgr", text: "LNG export licensing framework starts" },
-  { d: "2027-01-05", j: "US", id: "us-bm2", text: "Black mass correction takes effect", calc: 1 },
+  { d: "2027-01-05", j: "US", id: "us-bm2", text: "Black mass correction takes effect" },
   { d: "2027-01-10", j: "US", id: "us-affil", text: "Last day of the pause on the Affiliates Rule" },
   { d: "2027-01-19", j: "US", id: "us-remote", text: "Comments close on the remote access chip rule" },
   { d: "2027-01-19", j: "US", id: "us-el-dec", text: "Last day to complete shipments already en route under the December Entity List rule" },
-  { d: "2027-01-21", j: "US", id: "us-bm2", text: "Comments close on the black mass correction", calc: 1 },
-  { d: "2027-02-05", j: "US", id: "us-itar-re", text: "Comments close on the ITAR reexport rule. The State Department website says 20 February; work to the earlier date", calc: 1 },
+  { d: "2027-01-21", j: "US", id: "us-bm2", text: "Comments close on the black mass correction" },
+  { d: "2027-02-05", j: "US", id: "us-itar-re", text: "Comments close on the ITAR reexport rule" },
   { d: "2027-02-16", j: "US", id: "us-quantum", text: "Comments close on the quantum and semiconductor rule" },
   { d: "2027-02-17", j: "US", id: "us-remote", text: "90-day window ends for existing data centres to get a licence", calc: 1 },
   { d: "2027-02-19", j: "US", id: "us-csr", text: "Comments close on both space rules" },
-  { d: "2027-02-20", j: "US", id: "us-itar-re", text: "ITAR reexport exemption and general licence framework take effect", calc: 1 },
+  { d: "2027-02-22", j: "US", id: "us-itar-re", text: "ITAR reexport exemption and general licence framework take effect" },
   { d: "2027-06-01", j: "US", id: "us-csr", text: "Both space rules take effect" },
   { d: "2027-08-27", j: "US", id: "us-bm1", text: "Black mass and tungsten scrap order ends" },
   { d: "2027-10-01", j: "AU", id: "au-asreg", text: "Autonomous Sanctions Regulations 2011 lapse unless replaced" },
@@ -103,16 +103,16 @@ const ITEMS = [
   /* ---------------- UNITED STATES: recent changes ---------------- */
   { id: "us-el-dec", j: "US", reg: "EAR",
     sec: ["Amended: Supp. No. 4 to part 744 (Entity List)"],
-    t: ["chg"], title: "Additions and Revisions to the Entity List", ref: "2026-26009", by: "BIS, Commerce", date: "2026-12-18", eff: "2026-12-18", ind: ["semi", "it", "aero"], note: "On public inspection, due to be published 22 December 2026",
-    sum: "Adds 47 entries across 12 destinations and revises three. Most concern diversion of advanced chips and servers; others concern aircraft parts sent to Russia and Pakistani military programs. A licence is needed for all items subject to the EAR, with a presumption of denial.", links: [fr("2026-26009"), pdf("2026-26009")] },
+    t: ["chg"], title: "Additions and Revisions to the Entity List", ref: "91 FR 84485", by: "BIS, Commerce", date: "2026-12-22", eff: "2026-12-18", ind: ["semi", "it", "aero"],
+    sum: "Adds 47 entries across 12 destinations and revises three. Most concern diversion of advanced chips and servers; others concern aircraft parts sent to Russia and Pakistani military programs. A licence is needed for all items subject to the EAR, with a presumption of denial.", links: [fr("2026-26009")] },
   { id: "us-itar-re", j: "US", reg: "ITAR",
     sec: ["Amended: § 120.57(a), (c); § 123.10(a)", "Removed: § 123.9(e)", "Added: § 126.8; § 126.10"],
-    t: ["chg"], title: "Reexport Retransfer Exemption and General Licenses", ref: "2026-26072", by: "DDTC, State", date: "2026-12-21", eff: "2027-02-20", com: "2027-02-05", ind: ["aero"], note: "On public inspection, due to be published 22 December 2026. Dates are counted from then",
-    sum: "Moves the ITAR § 123.9(e) exemption to new § 126.8 and extends it from components to parts. It covers NATO members, Australia, Israel, Japan, New Zealand and South Korea. Creates a general licence framework in § 126.10 but issues no general licence yet.", links: [fr("2026-26072"), pdf("2026-26072")] },
+    t: ["chg"], title: "Reexport Retransfer Exemption and General Licenses", ref: "91 FR 84504", by: "DDTC, State", date: "2026-12-22", eff: "2027-02-22", com: "2027-02-05", ind: ["aero"],
+    sum: "Moves the ITAR § 123.9(e) exemption to new § 126.8 and extends it from components to parts. It covers NATO members, Australia, Israel, Japan, New Zealand and South Korea. Creates a general licence framework in § 126.10 but issues no general licence yet.", links: [fr("2026-26072")] },
   { id: "us-bm2", j: "US", reg: "DPAS",
     sec: ["Revised: Supp. No. 1 to 15 CFR part 700"],
-    t: ["chg"], title: "Recoverable Critical Minerals and Materials allocation order: correction", ref: "2026-26073", by: "BIS, Commerce", date: "2026-12-18", eff: "2027-01-05", until: "2027-08-28", com: "2027-01-21", ind: ["res"], note: "On public inspection, due to be published 22 December 2026. Dates are counted from then",
-    sum: "Widens \"black mass\" to include whole end-of-life lithium-ion batteries, which then need a licence to be exported.", links: [fr("2026-26073"), pdf("2026-26073")] },
+    t: ["chg"], title: "Recoverable Critical Minerals and Materials allocation order: correction", ref: "91 FR 84479", by: "BIS, Commerce", date: "2026-12-22", eff: "2027-01-05", until: "2027-08-28", com: "2027-01-21", ind: ["res"],
+    sum: "Widens \"black mass\" to include whole end-of-life lithium-ion batteries, which then need a licence to be exported.", links: [fr("2026-26073")] },
   { id: "us-csr", j: "US", reg: "EAR",
     sec: ["Amended: § 734.10(b)(1)(iv); § 740.2(a)(5)(i); § 740.15; § 744.7(a) notes; § 746.8(c)(2)(v); § 762.2; § 772.1", "Added: § 740.30", "ECCNs revised: 2B007, 9A004, 9A515, 9A604, 9D001, 9D002, 9D515, 9D604, 9E001, 9E002, 9E515, 9E604"],
     t: ["chg"], title: "Export Administration Regulations: Combined Space Reform", ref: "91 FR 84322", by: "BIS, Commerce", date: "2026-12-21", eff: "2027-06-01", com: "2027-02-19", ind: ["aero"],
@@ -237,8 +237,8 @@ const ITEMS = [
   /* ---------------- UNITED STATES: bills ---------------- */
   { id: "us-s6088", j: "US", reg: "ECRA",
     sec: ["Would add: § 1758A", "Would amend: § 1756 (50 U.S.C. 4815), new (e), (f); § 1760(c)(1)(A) and new (g) (50 U.S.C. 4819)", "Also amends: Fentanyl Sanctions Act § 7234 (21 U.S.C. 2334)", "Separate provisions: bill §§ 3, 4 and 6 on chipmaking equipment, chip security and AI model extraction"],
-    t: ["bill"], title: "Export Controls Modernization Act of 2026", ref: "S. 6088", by: "119th Congress", date: "2026-12-21", stage: 4, status: "Passed both chambers, awaiting the President", ind: ["semi", "it"],
-    sum: "Requires licences for advanced AI chips to countries of concern and bans licences for the most powerful ones. Requires rules on remote access within 60 days, controls on key chipmaking equipment within 150 days, and chip security measures. Raises maximum civil penalties to $1.2 million or four times the transaction value. The House passed it 331 to 0 on 21 December.", links: [gov("s6088es"), ["House vote record", "https://clerk.house.gov/Votes"], cong("s", 6088)] },
+    t: ["bill"], title: "Export Controls Modernization Act of 2026", ref: "S. 6088", by: "119th Congress", date: "2026-12-21", stage: 4, status: "Passed both chambers, awaiting the President", ind: ["semi", "it"], note: "Once the bill is presented, the President has 10 days to act, not counting Sundays. This Congress ends on 3 January 2027",
+    sum: "Requires licences for advanced AI chips to countries of concern and bans licences for the most powerful ones. Requires rules on remote access within 60 days, controls on key chipmaking equipment within 150 days, and chip security measures. Raises maximum civil penalties to $1.2 million or four times the transaction value. The House passed it 331 to 0 on 21 December.", links: [gov("s6088enr"), ["House vote record", "https://clerk.house.gov/Votes"], cong("s", 6088)] },
   { id: "us-s1744", also: "fms", j: "US", reg: "AECA",
     sec: ["Would amend: § 3(b)(2), (d) (22 U.S.C. 2753); § 21(e)(2)(A), (h) (2761); § 36(b), (c), (d)(2)(A) (2776); § 62(c)(1) (2796a); § 63(a)(2) (2796b)"],
     t: ["bill"], title: "PORCUPINE Act", ref: "S. 1744", by: "119th Congress", date: "2026-12-18", stage: 4, status: "Passed both chambers, presented to the President", ind: ["aero"],
