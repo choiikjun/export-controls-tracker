@@ -22,7 +22,7 @@ Anyone with the address can see a GitHub Pages site. On a free GitHub account th
 
 ## Automatic updates
 
-On weekdays, the news slides are refreshed at 6 am and 3 pm Sydney time, and the United States and Australia pages at 6 am. Monday covers the weekend. Each refresh appears here as a commit. You can still edit the files yourself, and the next refresh keeps your changes.
+From Monday to Saturday, the news slides are refreshed at 6 am and 3 pm Sydney time, and the United States and Australia pages at 6 am. Monday also covers Sunday. Each refresh appears here as a commit. You can still edit the files yourself, and the next refresh keeps your changes.
 
 ## Update it yourself
 
