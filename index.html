@@ -55,6 +55,10 @@ summary::after{content:"";width:11px;height:11px;margin:0 8px 4px 4px;border:sol
 details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .body{padding-bottom:28px}
 .out{margin-bottom:56px}
+.mtcr h4{font-size:15px;margin:0 0 6px}.mtcr li{max-width:68ch}.mtcr .plain{margin-bottom:22px}
+.mtcr table{margin-bottom:8px}.mtcr td:first-child{width:20%}.law td:last-child{width:28%}.law td:last-child a{display:block;padding:4px 0}
+.ask{padding:20px 4px;border-top:1px solid var(--hair)}.ask:first-of-type{border-top:0}.ask>h3{font-size:19px;margin-bottom:12px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px 32px}.pair .plain{margin:0}.pair .ours{background:var(--soft);border:1px solid var(--rule);padding:14px 16px}
 .chip{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;background:none;color:var(--ink);border:1px solid var(--rule);cursor:pointer}
 .chip:hover{background:var(--soft)}
 .chip[aria-pressed=true]{background:var(--navy);color:#fff}
@@ -97,11 +101,11 @@ tbody tr:focus{outline:none}
 .empty{background:var(--soft);padding:28px 16px}
 footer{background:var(--navy);padding-block:26px 40px;font-size:14px;color:#dbe2e8}
 footer p{max-width:76ch}
-@media(max-width:640px){.ag{grid-template-columns:1fr}}
+@media(max-width:640px){.ag,.pair{grid-template-columns:1fr}}
 @media(max-width:900px){
 .tools,.tools.four{grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}
 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-table,tbody,tr,td{display:block;width:100%}.sec{font-size:15px}.reg td:nth-child(n),.au td:nth-child(n),.top td:nth-child(n){width:100%}
+table,tbody,tr,td{display:block;width:100%}.sec{font-size:15px}.reg td:nth-child(n),.au td:nth-child(n),.mtcr td:nth-child(n),.top td:nth-child(n){width:100%}
 tr{padding:16px;border-bottom:1px solid var(--rule)}
 td{border:0;padding:0}td+td{margin-top:10px}
 td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(--mute)}
@@ -131,6 +135,7 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 <script src="data.js"></script>
 <script src="sales.js"></script>
 <script src="news.js"></script>
+<script src="mtcr.js"></script>
 <script>
 {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -196,12 +201,26 @@ function salesTable(tab, f, filtered, was) {
   return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">Proposed sales sent to Congress</h3><span class="small muted">${g.length} ${g.length === 1 ? "sale" : "sales"} since January 2026<br>Latest ${day(g[0][0])}</span></summary><div class="body"><p class="small muted" style="margin-bottom:12px">These are possible sales. The final value can be lower, and some never go ahead. Values are official estimates in U.S. dollars.</p><table class="reg sales" aria-labelledby="${id}-h"><thead><tr><th scope="col">Date posted</th><th scope="col">Buyer</th><th scope="col">What</th><th scope="col">Estimated value</th></tr></thead><tbody>${g.map(([d, who, what, val, u, e]) => `<tr><td data-l="Date posted" class="num">${day(d)}</td><td data-l="Buyer"><b>${esc(who)}</b></td><td data-l="What">${link([what, u.replace("~", SALES_BASE)])}${e ? `<div class="small muted">Emergency waiver of the review by Congress</div>` : ""}</td><td data-l="Estimated value" class="num">${esc(val)}</td></tr>`).join("")}</tbody></table></div></details>`;
 }
 
+/* The MTCR section is written text, not entries, so it follows the search box and hides when another filter is set. */
+function mtcr(tab, f, was) {
+  if (typeof MTCR === "undefined" || TABS[tab] !== "AU") return "";
+  if (f.area ? f.area !== "mtcr" : f.ind || f.st) return "";
+  if (!f.area && f.q && !f.q.toLowerCase().split(/\s+/).every(w => ("mtcr missile technology control regime " + JSON.stringify(MTCR)).toLowerCase().includes(w))) return "";
+  const src = k => link(MTCR_SRC[k]);
+  const part = (k, title, note, body) => { const id = `${tab}-mtcr-${k}`; return `<details id="${id}" ${f.q || was.includes(id) || (f.area && k === "short") ? "open" : ""}><summary><h3 id="${id}-h">${title}</h3><span class="small muted">${note}</span></summary><div class="body">${body}</div></details>`; };
+  return `<div class="area mtcr" id="${tab}-mtcr"><h2>MTCR</h2><p class="muted">The Missile Technology Control Regime and how it works with Australian export controls. Last checked ${day(MTCR_CHECKED)}.</p>
+${part("short", "What it is, in short", "", `<ul class="plain">${MTCR.short.map(x => `<li>${esc(x)}</li>`).join("")}</ul><table aria-label="MTCR categories"><thead><tr><th scope="col">Category</th><th scope="col">What it covers</th><th scope="col">What the Guidelines say about exports</th></tr></thead><tbody>${MTCR.cats.map(([a, b, c]) => `<tr><td><b>${esc(a)}</b></td><td data-l="What it covers">${esc(b)}</td><td data-l="What the Guidelines say about exports">${esc(c)}</td></tr>`).join("")}</tbody></table><p class="links">${["guide", "annex", "faq", "dfat"].map(src).join("")}</p>`)}
+${part("law", "How it works in Australian law now", `${MTCR.law.length} parts`, `<table class="law" aria-labelledby="${tab}-mtcr-law-h"><thead><tr><th scope="col">Part of the system</th><th scope="col">What it does</th><th scope="col">Source</th></tr></thead><tbody>${MTCR.law.map(([a, b, s]) => `<tr><td><b>${esc(a)}</b></td><td data-l="What it does">${esc(b)}</td><td data-l="Source">${s.map(src).join("")}</td></tr>`).join("")}</tbody></table>`)}
+${part("open", "What is unclear", `${MTCR.open.length} questions`, `<p class="small muted" style="max-width:68ch">Each question separates what the sources say from what is still open. The boxed text is this site's own reading, not official guidance or legal advice.</p>${MTCR.open.map(x => `<div class="ask"><h3>${esc(x.q)}</h3><div class="pair"><div><h4>What the sources say</h4><ul class="plain">${x.says.map(y => `<li>${esc(y)}</li>`).join("")}</ul></div><div class="ours"><h4>Still open, or our reading</h4><p>${esc(x.open)}</p></div></div><p class="links">${x.src.map(src).join("")}${x.go ? `<button class="lnk" data-go="${esc(x.go[0])}">${esc(x.go[1])}</button>` : ""}</p></div>`).join("")}<p class="small muted" style="max-width:68ch;padding:0 4px">${esc(MTCR.not)}</p>`)}
+${part("src", "All sources", `${Object.keys(MTCR_SRC).length} links`, `<ul class="plain">${Object.keys(MTCR_SRC).map(k => `<li>${src(k)}</li>`).join("")}</ul>`)}</div>`;
+}
+
 function list(tab, keep) {
   const j = TABS[tab], f = state[tab], p = $("#" + tab + "-panel"), base = ITEMS.filter(i => i.j === j);
   const hits = base.filter(i => fits(i, f)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   const filtered = f.q || f.ind || f.st || f.reg, was = keep || $$("details[open]", p).map(d => d.id);
-  $(".chips", p).innerHTML = [["", "All"], ...areasOf(j)].map(([k, l]) => `<button class="chip" data-area="${k}" aria-pressed="${(f.area || "") === k}">${l} (${base.filter(i => fits(i, { ...f, area: k })).length})</button>`).join("");
-  $(".count", p).innerHTML = `<span role="status">${hits.length === base.length ? `${base.length} entries` : `${hits.length} of ${base.length} entries`}, newest first</span><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button>${filtered || f.area ? `<button class="lnk" data-clear>Clear filters</button>` : ""}`;
+  $(".chips", p).innerHTML = [["", "All"], ...areasOf(j)].map(([k, l]) => `<button class="chip" data-area="${k}" aria-pressed="${(f.area || "") === k}">${l} (${base.filter(i => fits(i, { ...f, area: k })).length})</button>`).join("") + (j === "AU" && typeof MTCR !== "undefined" ? `<button class="chip" data-area="mtcr" aria-pressed="${f.area === "mtcr"}">MTCR</button>` : "");
+  $(".count", p).innerHTML = `<span role="status">${f.area === "mtcr" ? "Showing the MTCR section" : hits.length === base.length ? `${base.length} entries` : `${hits.length} of ${base.length} entries`}${f.area === "mtcr" ? "" : ", newest first"}</span><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button>${filtered || f.area ? `<button class="lnk" data-clear>Clear filters</button>` : ""}`;
   const head = `<thead><tr><th scope="col">Document</th>${j === "US" ? `<th scope="col">Regulation or act</th>` : ""}<th scope="col">Sections affected</th><th scope="col">Status and dates</th><th scope="col">Industries</th></tr></thead>`;
   const none = (a, k) => !filtered && j === "AU" && a === "san" && k === "bill" ? `<p class="empty">No bills named as sanctions bills were before Parliament when this page was checked. The draft Autonomous Sanctions Bill 2026 is under Proposals and policy.</p>` : "";
   $(".out", p).innerHTML = areasOf(j).filter(([a]) => !f.area || f.area === a).map(([a, name, about]) => {
@@ -214,7 +233,7 @@ function list(tab, keep) {
       return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">${l}</h3><span class="small muted">${g.length} ${g.length === 1 ? "entry" : "entries"}${last && k !== "reg" && k !== "act" ? `<br>Latest ${day(last.date)}` : ""}</span></summary><div class="body">${empty}${g.length ? `${k === "bill" ? `<p class="small muted" style="margin-bottom:12px">Stage bars: introduced, in or through committee, passed one chamber, passed both, law.</p>` : ""}<table class="reg ${j === "US" ? "wide" : "au"}" aria-labelledby="${id}-h">${head}<tbody>${g.map(i => row(i, k, a)).join("")}</tbody></table>` : ""}</div></details>`;
     }).join("") + (a === "fms" ? salesTable(tab, f, filtered, was) : "");
     return `<div class="area" id="${tab}-${a}"><h2>${name}</h2><p class="muted">${about}</p>${groups || `<p class="empty">No ${name} entries match these filters.</p>`}</div>`;
-  }).join("");
+  }).join("") + mtcr(tab, f, was);
 }
 
 function shell(tab) {
@@ -228,6 +247,7 @@ function shell(tab) {
   p.addEventListener("click", e => {
     const c = e.target.closest("[data-area]"), all = e.target.closest("[data-all]");
     if (c) { state[tab].area = c.dataset.area; list(tab); $(`[data-area="${c.dataset.area}"]`, p).focus({ preventScroll: true }); }
+    const g = e.target.closest("[data-go]"); if (g) return goItem(g.dataset.go, true);
     if (all) $$("details", p).forEach(d => d.open = !!all.dataset.all);
     if (e.target.closest("[data-clear]")) { set(tab, {}, []); $("#" + tab + "-q").focus({ preventScroll: true }); }
   });
@@ -252,7 +272,7 @@ ${AREAS.map(([a, name]) => fold(`s-${a}`, `${name}: look at these first`, many(T
 ${fold("s-ag", "Government agency websites", many(AGENCIES.US.length + AGENCIES.AU.length, "agency", "agencies"), `<div class="ag">${["US", "AU"].map(j => `<div><h3>${NAME[j]}</h3><ul>${AGENCIES[j].map(([n, s, u, d]) => `<li><a href="${safe(u)}" target="_blank" rel="noopener"><b>${esc(s)}</b> ${esc(n)}</a><span class="small muted">${esc(d)}</span></li>`).join("")}</ul></div>`).join("")}</div>`, true)}
 ${fold("s-dates", "Key dates ahead", next.length ? `${many(next.length, "date", "dates")}<br>Next ${day(next[0].d)}` : "", `${next.length ? `<table aria-labelledby="s-dates"><thead><tr><th scope="col">Date</th><th scope="col">Country</th><th scope="col">What happens</th></tr></thead><tbody>${next.map(x => `<tr><td class="num"><b>${day(x.d)}</b>${x.calc ? " *" : ""}</td><td class="num">${NAME[x.j]}</td><td>${go(x.id, x.text)}</td></tr>`).join("")}</tbody></table>${next.some(x => x.calc) ? `<p class="small muted" style="margin-top:10px">* Counted from the publication or start date. Confirm it in the document.</p>` : ""}` : `<p class="empty">No listed dates are left. Check the official sources for new ones.</p>`}`)}
 ${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Sanctions, Foreign Military Sales and AUKUS entries are not counted here.</p>`)}
-${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Foreign Military Sales entries cover the main policy memos, bills and laws, and every sale notice posted since January 2026. Routine memos on prices, codes and case closure are left out. Values are official estimates.</li><li>AUKUS entries cover laws, rules, treaties and official milestones since January 2026, plus the main earlier ones. An entry about both AUKUS and export controls is listed in both sections.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills, DFAT notices, State Department sales notices and Australian Defence announcements block some automatic checks, so changes there may appear later.</li></ul>`)}`;
+${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>The Australia tab also has a section on the Missile Technology Control Regime. It keeps what the sources say apart from open questions.</li><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Foreign Military Sales entries cover the main policy memos, bills and laws, and every sale notice posted since January 2026. Routine memos on prices, codes and case closure are left out. Values are official estimates.</li><li>AUKUS entries cover laws, rules, treaties and official milestones since January 2026, plus the main earlier ones. An entry about both AUKUS and export controls is listed in both sections.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills, DFAT notices, State Department sales notices and Australian Defence announcements block some automatic checks, so changes there may appear later.</li></ul>`)}`;
 }
 
 /* News slides: swipe, dots, arrows, and a slow automatic slide that stops when someone uses it. */
@@ -286,7 +306,7 @@ function goItem(id, push) {
   if (push) try { history.pushState(null, "", "#" + id); } catch {}
   const r = document.getElementById(id); $$("tr.hit").forEach(x => x.classList.remove("hit")); r.classList.add("hit"); r.focus({ preventScroll: true }); r.scrollIntoView({ block: "start", behavior: "instant" }); return true;
 }
-function route() { const h = decodeURIComponent(location.hash.slice(1)); if (h in TABS) show(h); else if (!goItem(h)) show("summary"); }
+function route() { const h = decodeURIComponent(location.hash.slice(1)); if (h in TABS) show(h); else if (h === "mtcr") { set("australia", { area: "mtcr" }); show("australia"); } else if (!goItem(h)) show("summary"); }
 
 $$("[role=tab]").forEach(b => b.addEventListener("click", () => open_(b.id.slice(4))));
 $("[role=tablist]").addEventListener("keydown", e => {
