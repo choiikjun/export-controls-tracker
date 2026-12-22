@@ -590,6 +590,28 @@ const ITEMS = [
 ];
 
 /* Where to check for new material. */
+/* Agency websites on the Summary tab: name, short name, address, what it covers. */
+const AGENCIES = {
+  US: [
+    ["Bureau of Industry and Security", "BIS", "https://www.bis.gov/", "Dual-use exports, the EAR and the Entity List"],
+    ["Directorate of Defense Trade Controls", "DDTC", "https://www.pmddtc.state.gov/ddtc_public", "Defence exports and the ITAR"],
+    ["Office of Foreign Assets Control", "OFAC", "https://ofac.treasury.gov/", "Sanctions"],
+    ["National Nuclear Security Administration", "NNSA", "https://www.energy.gov/nnsa/10-cfr-part-810", "Nuclear technology exports, 10 CFR Part 810"],
+    ["Nuclear Regulatory Commission", "NRC", "https://www.nrc.gov/about-nrc/ip/export-import", "Nuclear equipment and material exports"],
+    ["Drug Enforcement Administration, Diversion Control", "DEA", "https://www.deadiversion.usdoj.gov/", "Controlled substance exports"],
+    ["Customs and Border Protection", "CBP", "https://www.cbp.gov/trade/basic-import-export", "Enforcement at the border"]
+  ],
+  AU: [
+    ["Defence Export Controls", "DEC", "https://www.defence.gov.au/business-industry/exporting", "Defence and dual-use exports, and the DSGL"],
+    ["Department of Foreign Affairs and Trade", "DFAT", "https://www.dfat.gov.au/international-relations/security/sanctions", "Sanctions"],
+    ["Australian Border Force", "ABF", "https://www.abf.gov.au/importing-exporting-and-manufacturing/exporting/how-to-export", "Export declarations and prohibited exports"],
+    ["Australian Safeguards and Non-Proliferation Office", "ASNO", "https://www.dfat.gov.au/international-relations/global-security/asno/about-us", "Nuclear material and technology"],
+    ["Office of Drug Control", "ODC", "https://www.odc.gov.au/", "Controlled drug exports"],
+    ["Department of Industry, Science and Resources", "DISR", "https://www.industry.gov.au/mining-oil-and-gas/oil-and-gas/domestic-gas-reservation-scheme", "LNG exports and the gas reservation scheme"],
+    ["Department of Agriculture, Fisheries and Forestry", "DAFF", "https://www.agriculture.gov.au/biosecurity-trade/export", "Agricultural exports"]
+  ]
+};
+
 const SOURCES = {
   US: [
     ["Federal Register public inspection", "https://www.federalregister.gov/public-inspection/current", "Documents before they are published"],
@@ -606,6 +628,6 @@ const SOURCES = {
     ["Defence Export Controls", "https://www.defence.gov.au/business-industry/exporting", "Permits and the DSGL"],
     ["DFAT sanctions", "https://www.dfat.gov.au/international-relations/security/sanctions", "Sanctions news and frameworks"],
     ["DFAT Consolidated List", "https://www.dfat.gov.au/international-relations/security/sanctions/consolidated-list", "Screen names"],
-    ["Australian Border Force", "https://www.abf.gov.au/", "Export declarations"]
+    ["Australian Border Force", "https://www.abf.gov.au/importing-exporting-and-manufacturing/exporting/how-to-export", "Export declarations"]
   ]
 };
