@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Export Controls and Sanctions Tracker: United States and Australia</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="claude:search" content="Tracker of U.S. and Australian export control and sanctions updates, checked Monday to Saturday. Lists bills, acts, regulations, recent changes and proposals for each country, with Foreign Military Sales and AUKUS sections, with status, dates, affected industries and links to official government sources. Includes a summary with news slides, agency websites, key dates and changes by industry.">
+<meta name="claude:search" content="Tracker of U.S. and Australian export control and sanctions updates, checked Monday to Saturday. Lists bills, acts, regulations, recent changes and proposals for each country, with Foreign Military Sales, AUKUS and artificial intelligence sections, with status, dates, affected industries and links to official government sources. Includes a summary with news slides, agency websites, key dates and changes by industry.">
 <meta name="description" content="Bills, acts and regulations on U.S. and Australian export controls and sanctions, with links to official sources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -97,11 +97,29 @@ tbody tr:focus{outline:none}
 .dots{display:flex}.dots button{min-width:32px;padding:0;display:grid;place-items:center}
 .dots i{width:11px;height:11px;border-radius:50%;border:2px solid #fff}.dots [aria-current=true] i{background:var(--brick);border-color:var(--brick)}
 .step{justify-self:end;display:flex}.step svg{display:block;margin:auto}
+.ai{border:1px solid var(--rule);margin-bottom:52px;scroll-margin-top:54px}
+.ai .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px;padding:12px 20px;background:var(--navy);color:#fff}
+.ai .head h2{font-size:19px;letter-spacing:0;margin:0}.ai .head .muted{color:#dbe2e8}
+.ai .cols{min-height:532px;display:grid;grid-template-columns:minmax(270px,.85fr) 1.1fr 1fr}
+.ai .col{padding:14px 20px 12px;display:flex;flex-direction:column}.ai .col+.col{border-inline-start:1px solid var(--hair)}
+.ai .colh{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:44px;border-bottom:2px solid var(--rule)}
+.ai .scroll{height:430px;overflow-y:auto;scrollbar-width:thin;list-style:none;margin:0;padding:0}
+.ai .scroll li{padding:10px 8px 10px 0;border-bottom:1px solid var(--hair);line-height:1.35}
+.ai .scroll li a,.ai .scroll li .lnk{font-weight:500;line-height:1.35;padding:2px 0;display:inline-block}.ai .when{font-size:14px;color:var(--mute)}
+.ai .sw{display:flex}.ai .sw .chip{padding:4px 10px;min-height:36px;font-size:14px}.ai .sw .chip+.chip{border-inline-start:0}
+.donut{display:block;width:168px;height:168px;margin:10px auto 6px}.donut path{cursor:pointer;stroke:var(--panel);stroke-width:1.5}.donut path.dim{opacity:.3}
+.donut text{text-anchor:middle;fill:var(--ink)}.donut .big{font-size:34px;font-weight:700}.donut .sub{font-size:12.5px;fill:var(--mute)}
+.key{list-style:none;margin:0 0 8px;padding:0}.key button,.key p{font:inherit;font-size:15px;color:inherit;display:grid;grid-template-columns:14px 1fr auto;gap:10px;align-items:center;width:100%;min-height:32px;padding:2px 6px;background:none;border:0;text-align:start}
+.key button{cursor:pointer}.key button:hover,.key button[aria-pressed=true]{background:var(--soft)}.key button[aria-pressed=true]{font-weight:700}.key span:nth-child(2){text-decoration:underline;text-decoration-color:var(--hair);text-underline-offset:3px}
+.key p span:nth-child(2){text-decoration:none}.key p{font-weight:700;border-top:1px solid var(--hair)}.key i{width:14px;height:14px}.key b{font-variant-numeric:tabular-nums}
+.ai .note{font-size:13px;line-height:1.4;color:var(--mute)}
+.bills td:first-child{width:52%}.bills td{padding-block:10px}
 .plain{padding-inline-start:20px;margin:0;max-width:72ch}.plain li+li{margin-top:8px}
 .empty{background:var(--soft);padding:28px 16px}
 footer{background:var(--navy);padding-block:26px 40px;font-size:14px;color:#dbe2e8}
 footer p{max-width:76ch}
 @media(max-width:640px){.ag,.pair{grid-template-columns:1fr}}
+@media(max-width:1000px){.ai .cols{grid-template-columns:1fr}.ai .col+.col{border-inline-start:0;border-top:1px solid var(--rule)}.ai .scroll{height:auto;max-height:440px}.key button{min-height:44px}.ai .sw .chip{min-height:44px}}
 @media(max-width:900px){
 .tools,.tools.four{grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}
 thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -118,7 +136,7 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 <body>
 <header><div class="wrap">
 <h1>Export controls and sanctions tracker</h1>
-<p class="lede">Bills, acts, regulations and policy changes for the United States and Australia, with export controls, sanctions, Foreign Military Sales and AUKUS kept in separate tables. Every entry links to the official government source.</p>
+<p class="lede">Bills, acts, regulations and policy changes for the United States and Australia, with export controls, sanctions, Foreign Military Sales, AUKUS and artificial intelligence kept in separate tables. Every entry links to the official government source.</p>
 </div></header>
 <nav aria-label="Sections"><div class="wrap"><div role="tablist" aria-label="Sections">
 <button role="tab" id="tab-summary" aria-controls="summary-panel">Summary</button>
@@ -126,7 +144,7 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 <button role="tab" id="tab-australia" aria-controls="australia-panel">Australia</button>
 </div></div></nav>
 <main class="wrap">
-<div role="tabpanel" id="summary-panel" aria-labelledby="tab-summary" tabindex="-1"><div id="news"></div><div id="overview"></div></div>
+<div role="tabpanel" id="summary-panel" aria-labelledby="tab-summary" tabindex="-1"><div id="news"></div><div id="ai"></div><div id="overview"></div></div>
 <div role="tabpanel" id="us-panel" aria-labelledby="tab-us" tabindex="-1" hidden></div>
 <div role="tabpanel" id="australia-panel" aria-labelledby="tab-australia" tabindex="-1" hidden></div>
 <noscript><p>This page needs JavaScript to show the list.</p></noscript>
@@ -136,6 +154,8 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 <script src="sales.js"></script>
 <script src="news.js"></script>
 <script src="mtcr.js"></script>
+<script src="ai-bills.js"></script>
+<script src="ai.js"></script>
 <script>
 {
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -146,7 +166,8 @@ const MON = "January February March April May June July August September October
 const day = d => { const [y, m, x] = d.split("-").map(Number); return x + " " + MON[m - 1] + " " + y; };
 const TYPES = [["chg", "Recent changes"], ["bill", "Bills"], ["act", "Acts"], ["reg", "Regulations and lists"], ["prop", "Proposals and policy"], ["prog", "Agreements and milestones"]];
 const AREAS = [["exp", "Export controls", "Rules on goods, software and technology leaving the country."], ["san", "Sanctions", "Restrictions on dealing with countries, people, companies and ships."],
-  ["fms", "Foreign Military Sales", "U.S. government sales of defence equipment and services to other governments.", ["US"]], ["aukus", "AUKUS", "Laws, rules and milestones for the partnership between Australia, the UK and the U.S."]];
+  ["fms", "Foreign Military Sales", "U.S. government sales of defence equipment and services to other governments.", ["US"]], ["aukus", "AUKUS", "Laws, rules and milestones for the partnership between Australia, the UK and the U.S."],
+  ["ai", "Artificial intelligence", "Laws, orders, rules, policies and bills on AI. AI chip controls are listed here and under export controls."]];
 const areaOf = i => i.area || "exp", inArea = (i, a) => areaOf(i) === a || i.also === a;
 const areasOf = j => AREAS.filter(([, , , only]) => !only || only.includes(j));
 const TABS = { summary: null, us: "US", australia: "AU" }, NAME = { US: "United States", AU: "Australia" };
@@ -217,6 +238,60 @@ ${MTCR.deep.map(t => part(t.id, esc(t.title), `${t.open.length} questions`, `<p 
 ${part("src", "All sources", `${Object.keys(MTCR_SRC).length} links`, `<ul class="plain">${Object.keys(MTCR_SRC).map(k => `<li>${src(k)}</li>`).join("")}</ul>`)}</div>`;
 }
 
+/* How far a counted AI bill has got. Colours stay with the outcome in both countries. */
+const AIK = [["law", "Became law", "#a81f3a"], ["both", "Passed both chambers", "#5b3b8c"], ["one", "Passed one chamber", "#2b6ca3"], ["cmte", "Approved by a committee", "#b57f22"], ["intro", "No vote yet", "#7a8c9b"], ["dead", "Not proceeding", "#c3ced6"]];
+const aiHas = typeof AI_BILLS_US !== "undefined" && typeof AI_BILLS_AU !== "undefined";
+const aiRows = j => j === "US" ? AI_BILLS_US.rows : AI_BILLS_AU.rows;
+const aiLink = (j, id) => { const m = id.match(/^([a-z]+)(\d+)$/); return j === "AU" ? aphBill(id) : `https://www.congress.gov/bill/${AI_BILLS_US.congress}th-congress/${{ hr: "house-bill", s: "senate-bill", hjres: "house-joint-resolution", sjres: "senate-joint-resolution" }[m[1]]}/${m[2]}`; };
+const aphBill = id => "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=" + id;
+const aiRef = (j, id) => { const m = id.match(/^([a-z]+)(\d+)$/); return j === "AU" ? "" : ({ hr: "H.R. ", s: "S. ", hjres: "H.J. Res. ", sjres: "S.J. Res. " })[m[1]] + m[2]; };
+
+/* The AI panel on the Summary tab: chart, latest developments or the bills behind a slice, and AI news. */
+function ai() {
+  const box = $("#ai"); if (!aiHas || !box) return;
+  let j = "US", k = "";
+  box.innerHTML = `<section class="ai" aria-labelledby="ai-h"><div class="head"><h2 id="ai-h">Artificial intelligence regulation</h2><span class="small muted">Bills checked ${day(AI_BILLS_CHECKED)}</span></div><div class="cols"><div class="col" id="ai-chart"></div><div class="col" id="ai-mid"></div><div class="col"><div class="colh"><h3>AI news</h3><span class="small muted">${esc(AI_NEWS_UPDATED.replace(/ \d{4},.*/, ""))}</span></div><ul class="scroll" tabindex="0" aria-label="AI news">${AI_NEWS.map(x => `<li><div class="when">${day(x.d)}, ${esc(x.place)}</div>${link([x.title, x.url])}<div class="when">${esc(x.source)}</div></li>`).join("")}</ul></div></div></section>`;
+  const count = x => aiRows(j).filter(r => r[2] === x).length;
+  const chart = () => {
+    const all = aiRows(j).length, on = AIK.filter(([x]) => count(x)), least = 5, small = on.filter(([x]) => count(x) / all * 360 < least);
+    const left = 360 - small.length * least, big = on.filter(o => !small.includes(o)).reduce((a, [x]) => a + count(x), 0);
+    let at = 0; const xy = (r, a) => { const t = (a - 90) * Math.PI / 180; return (90 + r * Math.cos(t)).toFixed(2) + " " + (90 + r * Math.sin(t)).toFixed(2); };
+    const arcs = on.map(([x, l, c]) => { const w = Math.min(359.99, small.some(s => s[0] === x) ? least : count(x) / big * left), a = at, b = at += w, f = w > 180 ? 1 : 0;
+      return `<path data-k="${x}" class="${k && k !== x ? "dim" : ""}" fill="${c}" d="M${xy(86, a)}A86 86 0 ${f} 1 ${xy(86, b)}L${xy(54, b)}A54 54 0 ${f} 0 ${xy(54, a)}Z"/>`; }).join("");
+    const pend = ["both", "one", "cmte", "intro"], sum = pend.reduce((a, x) => a + count(x), 0);
+    const key = ([x, l, c]) => count(x) ? `<li><button data-k="${x}" aria-pressed="${k === x}"><i style="background:${c}"></i><span>${l}</span><b>${count(x)}</b></button></li>` : `<li><p style="border:0;font-weight:400"><i style="background:${c}"></i><span>${l}</span><b>0</b></p></li>`;
+    $("#ai-chart").innerHTML = `<div class="colh"><h3>AI bills</h3><div class="sw" role="group" aria-label="Country"><button class="chip" data-j="US" aria-pressed="${j === "US"}">U.S.</button><button class="chip" data-j="AU" aria-pressed="${j === "AU"}">Australia</button></div></div>
+<svg class="donut" viewBox="0 0 180 180" role="img" aria-label="${all} AI bills introduced: ${on.map(([x, l]) => count(x) + " " + l.toLowerCase()).join(", ")}">${arcs}<text class="big" x="90" y="95">${all}</text><text class="sub" x="90" y="113">introduced</text></svg>
+<ul class="key">${key(AIK[0])}<li><p><i></i><span>Still pending</span><b>${sum}</b></p></li>${AIK.filter(([x]) => pend.includes(x) && count(x)).map(key).join("")}${count("dead") ? key(AIK[5]) : ""}</ul>
+<p class="note">${esc(AI_COUNT_NOTE[j])}${small.length ? " Very thin slices are drawn a little wider so you can see them." : ""}</p>`;
+    const svg = $(".donut", box), centre = x => { const o = AIK.find(y => y[0] === x); $(".big", svg).textContent = o ? count(x) : all; $(".sub", svg).textContent = o ? o[1].replace("Passed one chamber", "past one chamber").replace("Approved by a committee", "past committee").toLowerCase() : "introduced"; };
+    centre(k); svg.addEventListener("pointerover", e => centre(e.target.dataset.k || k)); svg.addEventListener("pointerleave", () => centre(k));
+  };
+  const mid = () => {
+    const name = AIK.find(x => x[0] === k), g = aiRows(j).filter(r => r[2] === k);
+    $("#ai-mid").innerHTML = k ? `<div class="colh"><h3>${j === "US" ? "U.S." : "Australian"} bills: ${name[1].toLowerCase()} (${g.length})</h3><button class="lnk small" data-back>Back to latest</button></div><ul class="scroll" tabindex="0" aria-label="Bills">${g.map(r => `<li>${link([r[1], aiLink(j, r[0])])}<div class="when">${[aiRef(j, r[0]), r[4] && r[4] !== r[3] ? "Last action " + day(r[4]) : "Introduced " + day(r[3]), r[5] ? "Both parties" : ""].filter(Boolean).join(". ")}</div></li>`).join("")}</ul>`
+      : `<div class="colh"><h3>Latest developments</h3><button class="lnk small" data-tab="${TABOF[j]}" data-ind="" data-topic="ai">All ${j === "US" ? "U.S." : "Australian"} entries</button></div><ul class="scroll" tabindex="0" aria-label="Latest AI developments">${AI_LATEST.map(x => `<li><div class="when">${day(x.d)}, ${NAME[x.j]}</div>${x.go ? `<button class="lnk" data-go="${esc(x.go)}">${esc(x.text)}</button>` : link([x.text, x.url])}</li>`).join("")}</ul>`;
+  };
+  const draw = () => { chart(); mid(); };
+  box.addEventListener("click", e => {
+    const s = e.target.closest("[data-k]"), c = e.target.closest("[data-j]");
+    if (s) { k = k === s.dataset.k ? "" : s.dataset.k; draw(); if (s.tagName === "BUTTON") $(`.key [data-k="${s.dataset.k}"]`, box).focus({ preventScroll: true }); }
+    if (c) { j = c.dataset.j; k = ""; draw(); $(`[data-j="${j}"]`, box).focus({ preventScroll: true }); }
+    if (e.target.closest("[data-back]")) { k = ""; draw(); $("#ai-mid .scroll").focus({ preventScroll: true }); }
+  });
+  draw();
+}
+
+/* Every counted AI bill, at the end of the AI section on a country tab. Follows the search box. */
+function aiTable(tab, f, was) {
+  const j = TABS[tab]; if (!aiHas || f.reg || f.st || (f.ind && f.ind !== "it")) return "";
+  const words = (f.q || "").toLowerCase().split(/\s+/), id = `${tab}-ai-count`, label = Object.fromEntries(AIK);
+  const g = aiRows(j).filter(r => { const hay = [r[1], aiRef(j, r[0]), r[0], label[r[2]], r[5] ? "both parties bipartisan" : ""].join(" ").toLowerCase(); return words.every(w => hay.includes(w)); });
+  if (!g.length) return "";
+  const order = AIK.map(x => x[0]), sorted = [...g].sort((a, b) => order.indexOf(a[2]) - order.indexOf(b[2]));
+  return `<details id="${id}" ${f.q || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">All counted AI bills</h3><span class="small muted">${g.length} ${g.length === 1 ? "bill" : "bills"}<br>Checked ${day(AI_BILLS_CHECKED)}</span></summary><div class="body"><p class="small muted" style="margin-bottom:12px;max-width:72ch">${esc(AI_COUNT_NOTE[j])} The furthest along come first. Use the search box above to narrow the list${j === "US" ? ", for example with \"chatbot\", \"export\" or \"both parties\"" : ""}.</p><table class="reg bills" aria-labelledby="${id}-h"><thead><tr><th scope="col">Bill</th><th scope="col">How far it has got</th><th scope="col">Introduced</th>${j === "US" ? `<th scope="col">Last action</th>` : ""}</tr></thead><tbody>${sorted.map(r => `<tr><td>${link([r[1], aiLink(j, r[0])])}${j === "US" ? `<div class="small muted">${aiRef(j, r[0])}${r[5] ? ". Sponsors from both parties" : ""}</div>` : ""}</td><td data-l="How far it has got">${label[r[2]]}</td><td data-l="Introduced" class="num">${day(r[3])}</td>${j === "US" ? `<td data-l="Last action" class="num">${day(r[4])}</td>` : ""}</tr>`).join("")}</tbody></table></div></details>`;
+}
+
 function list(tab, keep) {
   const j = TABS[tab], f = state[tab], p = $("#" + tab + "-panel"), base = ITEMS.filter(i => i.j === j);
   const hits = base.filter(i => fits(i, f)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
@@ -233,7 +308,7 @@ function list(tab, keep) {
       if (!g.length && !empty) return "";
       const last = g.find(i => i.date);
       return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">${l}</h3><span class="small muted">${g.length} ${g.length === 1 ? "entry" : "entries"}${last && k !== "reg" && k !== "act" ? `<br>Latest ${day(last.date)}` : ""}</span></summary><div class="body">${empty}${g.length ? `${k === "bill" ? `<p class="small muted" style="margin-bottom:12px">Stage bars: introduced, in or through committee, passed one chamber, passed both, law.</p>` : ""}<table class="reg ${j === "US" ? "wide" : "au"}" aria-labelledby="${id}-h">${head}<tbody>${g.map(i => row(i, k, a)).join("")}</tbody></table>` : ""}</div></details>`;
-    }).join("") + (a === "fms" ? salesTable(tab, f, filtered, was) : "");
+    }).join("") + (a === "fms" ? salesTable(tab, f, filtered, was) : a === "ai" ? aiTable(tab, f, was) : "");
     return `<div class="area" id="${tab}-${a}"><h2>${name}</h2><p class="muted">${about}</p>${groups || `<p class="empty">No ${name} entries match these filters.</p>`}</div>`;
   }).join("") + mtcr(tab, f, was);
 }
@@ -270,11 +345,11 @@ function summary() {
   const many = (c, one, more) => `${c} ${c === 1 ? one : more}`;
   $("#overview").innerHTML = `${age > 14 ? `<p class="stale">This page was last checked ${age} days ago. Newer changes may be missing.</p>` : ""}
 <p class="muted" style="margin-bottom:8px">Last checked ${day(CHECKED)}</p><p class="finding">${esc(HEADLINE)}</p><div class="count" style="margin-bottom:12px"><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button></div>
-${AREAS.map(([a, name]) => fold(`s-${a}`, `${name}: look at these first`, many(TOP.filter(x => areaOf(byId[x.id]) === a).length, "entry", "entries"), `<table class="top" aria-labelledby="s-${a}"><thead><tr><th scope="col">Document</th><th scope="col">Why it matters</th><th scope="col">Status</th></tr></thead><tbody>${TOP.filter(x => areaOf(byId[x.id]) === a).map(x => { const i = byId[x.id], s = status(i); return `<tr><td>${go(i.id, i.title)}<div class="small muted">${NAME[i.j]}</div></td><td><div style="max-width:60ch">${esc(x.text)}</div></td><td data-l="Status"><span class="st ${s[0]}">${esc(s[1])}</span></td></tr>`; }).join("")}</tbody></table>`, a === "exp")).join("")}
+${AREAS.filter(([a]) => a !== "ai").map(([a, name]) => fold(`s-${a}`, `${name}: look at these first`, many(TOP.filter(x => areaOf(byId[x.id]) === a).length, "entry", "entries"), `<table class="top" aria-labelledby="s-${a}"><thead><tr><th scope="col">Document</th><th scope="col">Why it matters</th><th scope="col">Status</th></tr></thead><tbody>${TOP.filter(x => areaOf(byId[x.id]) === a).map(x => { const i = byId[x.id], s = status(i); return `<tr><td>${go(i.id, i.title)}<div class="small muted">${NAME[i.j]}</div></td><td><div style="max-width:60ch">${esc(x.text)}</div></td><td data-l="Status"><span class="st ${s[0]}">${esc(s[1])}</span></td></tr>`; }).join("")}</tbody></table>`, a === "exp")).join("")}
 ${fold("s-ag", "Government agency websites", many(AGENCIES.US.length + AGENCIES.AU.length, "agency", "agencies"), `<div class="ag">${["US", "AU"].map(j => `<div><h3>${NAME[j]}</h3><ul>${AGENCIES[j].map(([n, s, u, d]) => `<li><a href="${safe(u)}" target="_blank" rel="noopener"><b>${esc(s)}</b> ${esc(n)}</a><span class="small muted">${esc(d)}</span></li>`).join("")}</ul></div>`).join("")}</div>`, true)}
 ${fold("s-dates", "Key dates ahead", next.length ? `${many(next.length, "date", "dates")}<br>Next ${day(next[0].d)}` : "", `${next.length ? `<table aria-labelledby="s-dates"><thead><tr><th scope="col">Date</th><th scope="col">Country</th><th scope="col">What happens</th></tr></thead><tbody>${next.map(x => `<tr><td class="num"><b>${day(x.d)}</b>${x.calc ? " *" : ""}</td><td class="num">${NAME[x.j]}</td><td>${go(x.id, x.text)}</td></tr>`).join("")}</tbody></table>${next.some(x => x.calc) ? `<p class="small muted" style="margin-top:10px">* Counted from the publication or start date. Confirm it in the document.</p>` : ""}` : `<p class="empty">No listed dates are left. Check the official sources for new ones.</p>`}`)}
-${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Sanctions, Foreign Military Sales and AUKUS entries are not counted here.</p>`)}
-${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>The Australia tab also has a section on the Missile Technology Control Regime. It keeps what the sources say apart from open questions.</li><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Foreign Military Sales entries cover the main policy memos, bills and laws, and every sale notice posted since January 2026. Routine memos on prices, codes and case closure are left out. Values are official estimates.</li><li>AUKUS entries cover laws, rules, treaties and official milestones since January 2026, plus the main earlier ones. An entry about both AUKUS and export controls is listed in both sections.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills, DFAT notices, State Department sales notices and Australian Defence announcements block some automatic checks, so changes there may appear later.</li></ul>`)}`;
+${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Entries listed only under sanctions, Foreign Military Sales, AUKUS or artificial intelligence are not counted here.</p>`)}
+${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>The Australia tab also has a section on the Missile Technology Control Regime. It keeps what the sources say apart from open questions.</li><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Foreign Military Sales entries cover the main policy memos, bills and laws, and every sale notice posted since January 2026. Routine memos on prices, codes and case closure are left out. Values are official estimates.</li><li>AUKUS entries cover laws, rules, treaties and official milestones since January 2026, plus the main earlier ones. An entry about both AUKUS and export controls is listed in both sections.</li><li>Artificial intelligence entries cover presidential orders, the main laws, federal notices, national policies and the bills that have moved furthest or deal with human control of AI. State laws, agency guidance and court cases are left out. Every counted bill is in the searchable list at the end of each country's AI section.</li><li>The U.S. AI bill count comes from the official GovInfo status files and goes by title, so a bill that deals with AI but does not name it is missed. That includes S. 6088 on AI chips. The Australian count comes from the titles and summaries of all bills in the current Parliament.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills, DFAT notices, State Department sales notices and Australian Defence announcements block some automatic checks, so changes there may appear later.</li></ul>`)}`;
 }
 
 /* News slides: swipe, dots, arrows, and a slow automatic slide that stops when someone uses it. */
@@ -319,10 +394,10 @@ $("#summary-panel").addEventListener("click", e => {
   const g = e.target.closest("[data-go]"), t = e.target.closest("[data-tab]"), all = e.target.closest("[data-all]");
   if (all) $$("details", e.currentTarget).forEach(d => d.open = !!all.dataset.all);
   if (g) goItem(g.dataset.go, true);
-  if (t) { set(t.dataset.tab, { ind: t.dataset.ind, area: "exp" }); open_(t.dataset.tab, true); }
+  if (t) { set(t.dataset.tab, { ind: t.dataset.ind, area: t.dataset.topic || "exp" }); open_(t.dataset.tab, true); }
 });
 addEventListener("popstate", route);
-news(); summary(); shell("us"); shell("australia"); route();
+news(); ai(); summary(); shell("us"); shell("australia"); route();
 }
 </script>
 </body>
