@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Export Controls and Sanctions Tracker: United States and Australia</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="claude:search" content="Tracker of U.S. and Australian export control and sanctions updates, checked Monday to Saturday. Lists bills, acts, regulations, recent changes and proposals for each country, with status, dates, affected industries and links to official government sources. Includes a summary with news slides, agency websites, key dates and changes by industry.">
+<meta name="claude:search" content="Tracker of U.S. and Australian export control and sanctions updates, checked Monday to Saturday. Lists bills, acts, regulations, recent changes and proposals for each country, with Foreign Military Sales and AUKUS sections, with status, dates, affected industries and links to official government sources. Includes a summary with news slides, agency websites, key dates and changes by industry.">
 <meta name="description" content="Bills, acts and regulations on U.S. and Australian export controls and sanctions, with links to official sources.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -62,6 +62,7 @@ details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .reg td:first-child{width:60%}.reg td:nth-child(2){width:24%}
 .au td:first-child{width:36%}.au td:nth-child(2){width:30%}.au td:nth-child(3){width:19%}
 .wide td:first-child{width:34%}.wide td:nth-child(2){width:10%}.wide td:nth-child(3){width:26%}.wide td:nth-child(4){width:18%}
+.sales td:first-child{width:18%}.sales td:nth-child(2){width:20%}.sales td{padding-block:12px}
 .sec{font-size:14px}.sec p+p{margin-top:6px}.tools.four{grid-template-columns:2fr 1fr 1fr 1fr}
 .reg h3{font-size:18px}
 .reg .meta{font-size:14px;color:var(--mute);margin:3px 0 8px}
@@ -113,7 +114,7 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 <body>
 <header><div class="wrap">
 <h1>Export controls and sanctions tracker</h1>
-<p class="lede">Bills, acts, regulations and policy changes for the United States and Australia, with export controls and sanctions kept in separate tables. Every entry links to the official government source.</p>
+<p class="lede">Bills, acts, regulations and policy changes for the United States and Australia, with export controls, sanctions, Foreign Military Sales and AUKUS kept in separate tables. Every entry links to the official government source.</p>
 </div></header>
 <nav aria-label="Sections"><div class="wrap"><div role="tablist" aria-label="Sections">
 <button role="tab" id="tab-summary" aria-controls="summary-panel">Summary</button>
@@ -128,6 +129,7 @@ td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(-
 </main>
 <footer><div class="wrap"><p>The descriptions are short summaries, not legal advice. Read the official document before you rely on an entry.</p></div></footer>
 <script src="data.js"></script>
+<script src="sales.js"></script>
 <script src="news.js"></script>
 <script>
 {
@@ -137,9 +139,11 @@ const safe = u => /^https:\/\//.test(u) ? esc(u) : "#";
 const n = new Date(), today = [n.getFullYear(), n.getMonth() + 1, n.getDate()].map(x => String(x).padStart(2, "0")).join("-");
 const MON = "January February March April May June July August September October November December".split(" ");
 const day = d => { const [y, m, x] = d.split("-").map(Number); return x + " " + MON[m - 1] + " " + y; };
-const TYPES = [["chg", "Recent changes"], ["bill", "Bills"], ["act", "Acts"], ["reg", "Regulations and lists"], ["prop", "Proposals and policy"]];
-const AREAS = [["exp", "Export controls", "Rules on goods, software and technology leaving the country."], ["san", "Sanctions", "Restrictions on dealing with countries, people, companies and ships."]];
-const areaOf = i => i.area || "exp";
+const TYPES = [["chg", "Recent changes"], ["bill", "Bills"], ["act", "Acts"], ["reg", "Regulations and lists"], ["prop", "Proposals and policy"], ["prog", "Agreements and milestones"]];
+const AREAS = [["exp", "Export controls", "Rules on goods, software and technology leaving the country."], ["san", "Sanctions", "Restrictions on dealing with countries, people, companies and ships."],
+  ["fms", "Foreign Military Sales", "U.S. government sales of defence equipment and services to other governments.", ["US"]], ["aukus", "AUKUS", "Laws, rules and milestones for the partnership between Australia, the UK and the U.S."]];
+const areaOf = i => i.area || "exp", inArea = (i, a) => areaOf(i) === a || i.also === a;
+const areasOf = j => AREAS.filter(([, , , only]) => !only || only.includes(j));
 const TABS = { summary: null, us: "US", australia: "AU" }, NAME = { US: "United States", AU: "Australia" };
 const TABOF = { US: "us", AU: "australia" };
 const byId = Object.fromEntries(ITEMS.map(i => [i.id, i]));
@@ -151,6 +155,7 @@ function status(i) {
   if (i.until && i.until <= today) return ["ended", i.gone || "Ended"];
   if (i.t.includes("bill")) return [i.stage === 5 ? "force" : "pending", i.status];
   if (i.t.includes("prop")) return ["pending", i.status];
+  if (i.t.includes("prog")) return ["force", i.status];
   if (i.eff && i.eff > today) return ["soon", "Starts " + day(i.eff)];
   return ["force", i.status || (i.t[0] === "chg" ? "In effect" : "In force")];
 }
@@ -162,19 +167,19 @@ const regNames = i => (i.reg || "").split(/ and /).map(x => x.split(",")[0]);
 /* The filter lists every law or regulation named by at least two entries. The rest can be searched. */
 const REGS = Object.entries(ITEMS.flatMap(i => i.reg ? regNames(i) : []).reduce((a, x) => (a[x] = (a[x] || 0) + 1, a), {})).filter(([x, c]) => c > 1 && x !== "None amended").map(([x]) => x).sort();
 
-function row(i, k) {
+function row(i, k, a) {
   const [st, label] = status(i), bill = i.t.includes("bill"), d = [];
-  if (i.date) d.push((bill ? "Last action " : i.t.includes("prop") ? "Published " : "Made or published ") + day(i.date));
+  if (i.date) d.push((bill ? "Last action " : i.t.includes("prop") ? "Published " : i.t.includes("prog") ? "" : "Made or published ") + day(i.date));
   if (i.eff && st !== "soon" && i.eff !== i.date) d.push((st === "ended" ? "Started " : "Since ") + day(i.eff));
   if (i.until && st !== "ended") { const u = new Date(i.until + "T12:00:00"); u.setDate(u.getDate() - 1); d.push("Runs through " + u.getDate() + " " + MON[u.getMonth()] + " " + u.getFullYear()); }
   const inds = i.ind.includes("all") ? ["All industries"] : i.ind.map(x => INDUSTRIES[x] || "Other goods");
-  return `<tr ${k === i.t[0] ? `id="${esc(i.id)}" ` : ""}tabindex="-1"><td><h3>${esc(i.title)}</h3><p class="meta">${esc(i.ref)}. ${esc(i.by)}</p><p class="sum">${esc(i.sum)}</p>${i.note ? `<p class="small muted">${esc(i.note)}.</p>` : ""}<p class="links">${i.links.map(link).join("")}</p></td>
+  return `<tr ${k === i.t[0] && a === areaOf(i) ? `id="${esc(i.id)}" ` : ""}tabindex="-1"><td><h3>${esc(i.title)}</h3><p class="meta">${esc(i.ref)}. ${esc(i.by)}</p><p class="sum">${esc(i.sum)}</p>${i.note ? `<p class="small muted">${esc(i.note)}.</p>` : ""}<p class="links">${i.links.map(link).join("")}</p></td>
 ${i.j === "US" ? `<td data-l="Regulation or act"><b>${esc(i.reg)}</b></td>` : ""}<td data-l="Sections affected" class="sec">${(i.sec || []).map(sec).join("")}</td><td data-l="Status"><span class="st ${st}">${esc(label)}</span>${bill ? `<div class="pips" role="img" aria-label="Stage ${i.stage} of 5">${[1, 2, 3, 4, 5].map(x => `<i class="${x <= i.stage ? "on" : ""}"></i>`).join("")}</div>` : ""}${d.map(x => `<div class="small muted">${esc(x)}</div>`).join("")}${i.com ? `<div class="small ${open(i) ? "open" : "muted"}">${open(i) ? "Comments open to " : "Comments closed "}${day(i.com)}</div>` : ""}</td>
 <td data-l="Industries" class="small">${esc(inds.join(", "))}</td></tr>`;
 }
 
 function fits(i, f) {
-  if (f.area && areaOf(i) !== f.area) return false;
+  if (f.area && !inArea(i, f.area)) return false;
   if (f.ind && !i.ind.includes(f.ind) && !i.ind.includes("all")) return false;
   if (f.reg && !regNames(i).includes(f.reg)) return false;
   if (f.st === "open" ? !open(i) : f.st && status(i)[0] !== f.st) return false;
@@ -182,24 +187,33 @@ function fits(i, f) {
   return !f.q || f.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
 }
 
+/* Sales notified to Congress. They follow the search box and hide when another filter rules them out. */
+function salesTable(tab, f, filtered, was) {
+  if (typeof SALES === "undefined" || f.reg || f.st || (f.ind && f.ind !== "aero")) return "";
+  const words = (f.q || "").toLowerCase().split(/\s+/), id = `${tab}-fms-sales`;
+  const g = SALES.filter(x => words.every(w => [x[1], x[2], x[3], day(x[0])].join(" ").toLowerCase().includes(w)));
+  if (!g.length) return "";
+  return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">Proposed sales sent to Congress</h3><span class="small muted">${g.length} ${g.length === 1 ? "sale" : "sales"} since January 2026<br>Latest ${day(g[0][0])}</span></summary><div class="body"><p class="small muted" style="margin-bottom:12px">These are possible sales. The final value can be lower, and some never go ahead. Values are official estimates in U.S. dollars.</p><table class="reg sales" aria-labelledby="${id}-h"><thead><tr><th scope="col">Date posted</th><th scope="col">Buyer</th><th scope="col">What</th><th scope="col">Estimated value</th></tr></thead><tbody>${g.map(([d, who, what, val, u, e]) => `<tr><td data-l="Date posted" class="num">${day(d)}</td><td data-l="Buyer"><b>${esc(who)}</b></td><td data-l="What">${link([what, u.replace("~", SALES_BASE)])}${e ? `<div class="small muted">Emergency waiver of the review by Congress</div>` : ""}</td><td data-l="Estimated value" class="num">${esc(val)}</td></tr>`).join("")}</tbody></table></div></details>`;
+}
+
 function list(tab, keep) {
   const j = TABS[tab], f = state[tab], p = $("#" + tab + "-panel"), base = ITEMS.filter(i => i.j === j);
   const hits = base.filter(i => fits(i, f)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
   const filtered = f.q || f.ind || f.st || f.reg, was = keep || $$("details[open]", p).map(d => d.id);
-  $(".chips", p).innerHTML = [["", "Both"], ...AREAS].map(([k, l]) => `<button class="chip" data-area="${k}" aria-pressed="${(f.area || "") === k}">${l} (${base.filter(i => fits(i, { ...f, area: k })).length})</button>`).join("");
+  $(".chips", p).innerHTML = [["", "All"], ...areasOf(j)].map(([k, l]) => `<button class="chip" data-area="${k}" aria-pressed="${(f.area || "") === k}">${l} (${base.filter(i => fits(i, { ...f, area: k })).length})</button>`).join("");
   $(".count", p).innerHTML = `<span role="status">${hits.length === base.length ? `${base.length} entries` : `${hits.length} of ${base.length} entries`}, newest first</span><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button>${filtered || f.area ? `<button class="lnk" data-clear>Clear filters</button>` : ""}`;
   const head = `<thead><tr><th scope="col">Document</th>${j === "US" ? `<th scope="col">Regulation or act</th>` : ""}<th scope="col">Sections affected</th><th scope="col">Status and dates</th><th scope="col">Industries</th></tr></thead>`;
   const none = (a, k) => !filtered && j === "AU" && a === "san" && k === "bill" ? `<p class="empty">No bills named as sanctions bills were before Parliament when this page was checked. The draft Autonomous Sanctions Bill 2026 is under Proposals and policy.</p>` : "";
-  $(".out", p).innerHTML = AREAS.filter(([a]) => !f.area || f.area === a).map(([a, name, about]) => {
-    const inArea = hits.filter(i => areaOf(i) === a);
+  $(".out", p).innerHTML = areasOf(j).filter(([a]) => !f.area || f.area === a).map(([a, name, about]) => {
+    const mine = hits.filter(i => inArea(i, a));
     /* An entry with two types, such as a new Act, is listed in both groups. */
     const groups = TYPES.map(([k, l]) => {
-      const g = inArea.filter(i => i.t.includes(k)), id = `${tab}-${a}-${k}`, empty = none(a, k);
+      const g = mine.filter(i => i.t.includes(k)), id = `${tab}-${a}-${k}`, empty = none(a, k);
       if (!g.length && !empty) return "";
       const last = g.find(i => i.date);
-      return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">${l}</h3><span class="small muted">${g.length} ${g.length === 1 ? "entry" : "entries"}${last && k !== "reg" && k !== "act" ? `<br>Latest ${day(last.date)}` : ""}</span></summary><div class="body">${empty}${g.length ? `${k === "bill" ? `<p class="small muted" style="margin-bottom:12px">Stage bars: introduced, in or through committee, passed one chamber, passed both, law.</p>` : ""}<table class="reg ${j === "US" ? "wide" : "au"}" aria-labelledby="${id}-h">${head}<tbody>${g.map(i => row(i, k)).join("")}</tbody></table>` : ""}</div></details>`;
-    }).join("");
-    return `<div class="area" id="${tab}-${a}"><h2>${name}</h2><p class="muted">${about}</p>${groups || `<p class="empty">No ${name.toLowerCase()} entries match these filters.</p>`}</div>`;
+      return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">${l}</h3><span class="small muted">${g.length} ${g.length === 1 ? "entry" : "entries"}${last && k !== "reg" && k !== "act" ? `<br>Latest ${day(last.date)}` : ""}</span></summary><div class="body">${empty}${g.length ? `${k === "bill" ? `<p class="small muted" style="margin-bottom:12px">Stage bars: introduced, in or through committee, passed one chamber, passed both, law.</p>` : ""}<table class="reg ${j === "US" ? "wide" : "au"}" aria-labelledby="${id}-h">${head}<tbody>${g.map(i => row(i, k, a)).join("")}</tbody></table>` : ""}</div></details>`;
+    }).join("") + (a === "fms" ? salesTable(tab, f, filtered, was) : "");
+    return `<div class="area" id="${tab}-${a}"><h2>${name}</h2><p class="muted">${about}</p>${groups || `<p class="empty">No ${name} entries match these filters.</p>`}</div>`;
   }).join("");
 }
 
@@ -208,7 +222,7 @@ function shell(tab) {
   p.innerHTML = `<h2>${NAME[j]}</h2><div class="tools ${j === "US" ? "four" : ""}"><label>Search<input type="search" id="${tab}-q" data-f="q" placeholder="${j === "US" ? "Title, topic or section, such as 126.1" : "Title, topic or section, such as 13E"}" autocomplete="off"></label>${j === "US" ? `<label>Regulation or act<select id="${tab}-law" data-f="reg"><option value="">All</option>${REGS.map(x => `<option>${esc(x)}</option>`).join("")}</select></label>` : ""}
 <label>Industry<select id="${tab}-ind" data-f="ind"><option value="">All</option>${Object.entries(INDUSTRIES).map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label>
 <label>Status<select id="${tab}-st" data-f="st"><option value="">Any</option><option value="force">In effect</option><option value="soon">Not started yet</option><option value="pending">Bill or proposal</option><option value="open">Open for comment</option><option value="ended">Ended</option></select></label></div>
-<div class="chips" role="group" aria-label="Show export controls, sanctions or both"></div><div class="count"></div><div class="out"></div>
+<div class="chips" role="group" aria-label="Choose a topic"></div><div class="count"></div><div class="out"></div>
 <section><h2>Official places to check for updates</h2><ul class="plain">${SOURCES[j].map(([t, u, d]) => `<li>${link([t, u])}. ${esc(d)}.</li>`).join("")}</ul></section>`;
   p.addEventListener("input", e => { const k = e.target.dataset.f; if (k) { state[tab][k] = e.target.value.trim(); list(tab); } });
   p.addEventListener("click", e => {
@@ -237,8 +251,8 @@ function summary() {
 ${AREAS.map(([a, name]) => fold(`s-${a}`, `${name}: look at these first`, many(TOP.filter(x => areaOf(byId[x.id]) === a).length, "entry", "entries"), `<table class="top" aria-labelledby="s-${a}"><thead><tr><th scope="col">Document</th><th scope="col">Why it matters</th><th scope="col">Status</th></tr></thead><tbody>${TOP.filter(x => areaOf(byId[x.id]) === a).map(x => { const i = byId[x.id], s = status(i); return `<tr><td>${go(i.id, i.title)}<div class="small muted">${NAME[i.j]}</div></td><td><div style="max-width:60ch">${esc(x.text)}</div></td><td data-l="Status"><span class="st ${s[0]}">${esc(s[1])}</span></td></tr>`; }).join("")}</tbody></table>`, a === "exp")).join("")}
 ${fold("s-ag", "Government agency websites", many(AGENCIES.US.length + AGENCIES.AU.length, "agency", "agencies"), `<div class="ag">${["US", "AU"].map(j => `<div><h3>${NAME[j]}</h3><ul>${AGENCIES[j].map(([n, s, u, d]) => `<li><a href="${safe(u)}" target="_blank" rel="noopener"><b>${esc(s)}</b> ${esc(n)}</a><span class="small muted">${esc(d)}</span></li>`).join("")}</ul></div>`).join("")}</div>`, true)}
 ${fold("s-dates", "Key dates ahead", next.length ? `${many(next.length, "date", "dates")}<br>Next ${day(next[0].d)}` : "", `${next.length ? `<table aria-labelledby="s-dates"><thead><tr><th scope="col">Date</th><th scope="col">Country</th><th scope="col">What happens</th></tr></thead><tbody>${next.map(x => `<tr><td class="num"><b>${day(x.d)}</b>${x.calc ? " *" : ""}</td><td class="num">${NAME[x.j]}</td><td>${go(x.id, x.text)}</td></tr>`).join("")}</tbody></table>${next.some(x => x.calc) ? `<p class="small muted" style="margin-top:10px">* Counted from the publication or start date. Confirm it in the document.</p>` : ""}` : `<p class="empty">No listed dates are left. Check the official sources for new ones.</p>`}`)}
-${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Sanctions are not counted here because most apply to everyone.</p>`)}
-${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills and DFAT notices block automatic checks, so changes there may appear later.</li></ul>`)}`;
+${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Sanctions, Foreign Military Sales and AUKUS entries are not counted here.</p>`)}
+${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Foreign Military Sales entries cover the main policy memos, bills and laws, and every sale notice posted since January 2026. Routine memos on prices, codes and case closure are left out. Values are official estimates.</li><li>AUKUS entries cover laws, rules, treaties and official milestones since January 2026, plus the main earlier ones. An entry about both AUKUS and export controls is listed in both sections.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked Monday to Saturday at 6 am Sydney time, and the news at 6 am and 3 pm. Monday also covers Sunday. Australian bills and DFAT notices block automatic checks, so changes there may appear later.</li></ul>`)}`;
 }
 
 /* News slides: swipe, dots, arrows, and a slow automatic slide that stops when someone uses it. */

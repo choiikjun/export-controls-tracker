@@ -6,6 +6,7 @@ A web page that lists bills, acts, regulations and policy changes on United Stat
 
 - `index.html` is the page.
 - `data.js` holds the bills, acts, regulations and dates.
+- `sales.js` holds the proposed Foreign Military Sales.
 - `news.js` holds the news slides on the Summary tab.
 - `README.md` is this guide.
 
@@ -15,7 +16,7 @@ Anyone with the address can see a GitHub Pages site. On a free GitHub account th
 
 1. Sign in to GitHub, select **+** at the top right, then **New repository**.
 2. Name it, for example `export-controls-tracker`, choose **Public**, and select **Create repository**.
-3. Select **uploading an existing file**, drag in `index.html`, `data.js`, `news.js` and `README.md`, then select **Commit changes**.
+3. Select **uploading an existing file**, drag in `index.html`, `data.js`, `sales.js`, `news.js` and `README.md`, then select **Commit changes**.
 4. Open **Settings**, then **Pages**.
 5. Under **Build and deployment**, set **Source** to **Deploy from a branch**. Choose the `main` branch and the `/ (root)` folder, then select **Save**.
 6. Wait a few minutes and reload the Pages screen. It shows your address, which looks like `https://YOUR-USERNAME.github.io/export-controls-tracker/`.
@@ -27,7 +28,7 @@ From Monday to Saturday, the news slides are refreshed at 6 am and 3 pm Sydney t
 ## Update it yourself
 
 1. Open `data.js` on GitHub and select the pencil icon.
-2. Copy an existing entry, change the details, and give it a new `id`. Add `area: "san"` for a sanctions entry. The top of the file explains each field.
+2. Copy an existing entry, change the details, and give it a new `id`. Add `area: "san"` for a sanctions entry, `"fms"` for Foreign Military Sales or `"aukus"` for AUKUS. The top of the file explains each field.
 3. Change `CHECKED` to today's date. Review `HEADLINE`, `TOP`, `DATES` and `BY_INDUSTRY`, which feed the Summary tab.
 4. Select **Commit changes**. The live page updates within a few minutes.
 
