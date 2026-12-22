@@ -20,7 +20,11 @@ Anyone with the address can see a GitHub Pages site. On a free GitHub account th
 5. Under **Build and deployment**, set **Source** to **Deploy from a branch**. Choose the `main` branch and the `/ (root)` folder, then select **Save**.
 6. Wait a few minutes and reload the Pages screen. It shows your address, which looks like `https://YOUR-USERNAME.github.io/export-controls-tracker/`.
 
-## Update it
+## Automatic updates
+
+The news slides are refreshed at 6 am and 3 pm Sydney time, and the United States and Australia pages at 6 am. Each refresh appears here as a commit. You can still edit the files yourself, and the next refresh keeps your changes.
+
+## Update it yourself
 
 1. Open `data.js` on GitHub and select the pencil icon.
 2. Copy an existing entry, change the details, and give it a new `id`. Add `area: "san"` for a sanctions entry. The top of the file explains each field.
