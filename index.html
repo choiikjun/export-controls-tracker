@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Export Controls and Sanctions Tracker: United States and Australia</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="claude:search" content="Tracker of U.S. and Australian export control and sanctions updates, checked daily. Lists bills, acts, regulations, recent changes and proposals for each country, with status, dates, affected industries and links to official government sources. Includes a summary with news slides, key dates and changes by industry.">
+<meta name="description" content="Bills, acts and regulations on U.S. and Australian export controls and sanctions, with links to official sources.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--navy:#253746;--red:#84172c;--bg:#fff;--soft:#eef1f4;--ink:#253746;--mute:#56646f;--rule:#253746;--hair:#d3dae0;--brick:#84172c;--panel:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-wrap:break-word}
+.wrap{max-width:1360px;margin:auto;padding-inline:max(16px,min(4vw,40px))}
+header{background:var(--navy);color:#fff}header .wrap{padding-block:36px 30px}
+h1{font-size:clamp(32px,5.4vw,60px);line-height:1.02;letter-spacing:-.03em;font-weight:700;margin:0;max-width:20ch;text-wrap:balance}
+h2{font-size:clamp(23px,2.6vw,30px);line-height:1.15;letter-spacing:-.015em;margin:0 0 14px;text-wrap:balance}
+h3{font-size:17px;line-height:1.3;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration-color:var(--brick);text-decoration-thickness:1.5px;text-underline-offset:3px}
+a:hover{color:var(--brick)}
+:focus-visible{outline:3px solid var(--brick);outline-offset:2px}
+.lede{max-width:62ch;margin-top:14px;color:#dbe2e8}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--rule)}
+[role=tablist]{display:flex;gap:clamp(18px,4vw,36px)}
+[role=tab]{font:inherit;font-weight:500;font-size:17px;color:var(--mute);background:none;border:0;padding:0;min-height:52px;border-bottom:5px solid transparent;margin-bottom:-2px;cursor:pointer}
+[role=tab]:hover{color:var(--ink)}
+[role=tab][aria-selected=true]{color:var(--ink);font-weight:700;border-color:var(--brick)}
+[role=tabpanel]{padding-block:36px 64px}
+section+section{margin-top:52px}
+table{border-collapse:collapse;width:100%;background:var(--panel)}
+caption{text-align:start}
+thead th{background:var(--soft)}
+th{font-size:14px;font-weight:500;text-align:start;color:var(--mute);border-bottom:2px solid var(--rule);padding:10px 16px}
+td{vertical-align:top;padding:16px;border-bottom:1px solid var(--hair);text-align:start}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.muted{color:var(--mute)}.small{font-size:14px}
+.finding{font-size:clamp(25px,3.6vw,40px);line-height:1.12;letter-spacing:-.02em;max-width:26ch;font-weight:700;margin-bottom:26px}
+.stale{background:var(--soft);border:2px solid var(--brick);padding:12px 16px;margin-bottom:24px}
+.lnk{font:inherit;font-weight:700;color:inherit;background:none;border:0;padding:4px 0;text-align:start;text-decoration:underline;text-decoration-color:var(--brick);text-decoration-thickness:1.5px;text-underline-offset:3px;cursor:pointer}
+.lnk:hover{color:var(--brick)}
+.tools{display:grid;grid-template-columns:2fr 1fr 1fr;gap:14px;margin-bottom:16px}
+.tools label{font-size:14px;color:var(--mute);display:grid;gap:4px}
+input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--panel);border:1px solid var(--rule);border-radius:0;min-height:46px;padding:8px 12px;width:100%}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.area{scroll-margin-top:72px}.area+.area{margin-top:56px}.area>h2{font-size:clamp(26px,3.2vw,38px);margin-bottom:4px}.area>p{margin-bottom:16px}
+details{border-top:2px solid var(--rule)}details:last-of-type{border-bottom:2px solid var(--rule)}
+summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:14px;min-height:60px;padding:10px 4px}
+summary::-webkit-details-marker{display:none}summary:hover{background:var(--soft)}
+summary h2,summary h3{font-size:20px;line-height:1.3;letter-spacing:0;margin:0;flex:1}summary .small{text-align:end}
+summary::after{content:"";width:11px;height:11px;margin:0 8px 4px 4px;border:solid var(--brick);border-width:0 3px 3px 0;transform:rotate(45deg);flex:none}
+details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
+.body{padding-bottom:28px}
+.out{margin-bottom:56px}
+.chip{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;background:none;color:var(--ink);border:1px solid var(--rule);cursor:pointer}
+.chip:hover{background:var(--soft)}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff}
+.count{margin-bottom:26px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;min-height:44px}
+.reg td:first-child{width:60%}.reg td:nth-child(2){width:24%}
+.au td:first-child{width:36%}.au td:nth-child(2){width:30%}.au td:nth-child(3){width:19%}
+.wide td:first-child{width:34%}.wide td:nth-child(2){width:10%}.wide td:nth-child(3){width:26%}.wide td:nth-child(4){width:18%}
+.sec{font-size:14px}.sec p+p{margin-top:6px}.tools.four{grid-template-columns:2fr 1fr 1fr 1fr}
+.reg h3{font-size:18px}
+.reg .meta{font-size:14px;color:var(--mute);margin:3px 0 8px}
+.reg .sum{max-width:68ch}
+.links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:6px}
+.links a{display:inline-flex;align-items:center;min-height:36px;font-weight:500}
+.st{font-weight:700}.soon,.open{color:var(--brick)}
+.pips{display:flex;gap:4px;margin:8px 0 4px;max-width:150px}
+.pips i{height:7px;flex:1;border:1px solid var(--rule)}.pips i.on{background:var(--rule)}
+.top td:first-child{width:32%}.top td:last-child{width:22%}
+tr.hit td{background:color-mix(in srgb,var(--brick) 12%,var(--panel))}
+tbody tr:focus{outline:none}
+.news{background:var(--red);color:#fff;--mute:#f3dde1;--brick:#fff;--ink:#fff;margin-bottom:52px}
+.news .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 20px;padding:14px clamp(16px,2.6vw,32px);border-bottom:1px solid #b76573}
+.news .head h2{font-size:19px;letter-spacing:0;margin:0}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;padding:clamp(20px,2.6vw,32px) clamp(16px,2.6vw,32px) 12px}
+.slide h3{font-size:clamp(24px,3.2vw,38px);line-height:1.1;letter-spacing:-.02em;max-width:26ch;text-wrap:balance}
+.slide>p{max-width:64ch;margin-top:12px}
+.slide .src{margin-top:auto;padding-top:22px;align-self:flex-end;text-align:end;line-height:1.4}
+.bar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(4px,1.4vw,20px) 6px}
+.bar button{font:inherit;font-weight:500;font-size:15px;color:var(--ink);background:none;border:0;min-width:44px;min-height:44px;cursor:pointer;padding:0 12px}
+.bar button:hover{text-decoration:underline}.bar button:hover svg{stroke-width:4}
+.dots{display:flex}.dots button{min-width:32px;padding:0;display:grid;place-items:center}
+.dots i{width:11px;height:11px;border-radius:50%;border:2px solid #fff}.dots [aria-current=true] i{background:var(--brick);border-color:var(--brick)}
+.step{justify-self:end;display:flex}.step svg{display:block;margin:auto}
+.plain{padding-inline-start:20px;margin:0;max-width:72ch}.plain li+li{margin-top:8px}
+.empty{background:var(--soft);padding:28px 16px}
+footer{background:var(--navy);padding-block:26px 40px;font-size:14px;color:#dbe2e8}
+footer p{max-width:76ch}
+@media(max-width:900px){
+.tools,.tools.four{grid-template-columns:1fr 1fr}.tools label:first-child{grid-column:1/-1}
+thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+table,tbody,tr,td{display:block;width:100%}.sec{font-size:15px}.reg td:nth-child(n),.au td:nth-child(n),.top td:nth-child(n){width:100%}
+tr{padding:16px;border-bottom:1px solid var(--rule)}
+td{border:0;padding:0}td+td{margin-top:10px}
+td[data-l]::before{content:attr(data-l);display:block;font-size:14px;color:var(--mute)}
+.links a{min-height:44px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{.track{display:block}.bar,nav,.tools,.chips,.count{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Export controls and sanctions tracker</h1>
+<p class="lede">Bills, acts, regulations and policy changes for the United States and Australia, with export controls and sanctions kept in separate tables. Every entry links to the official government source.</p>
+</div></header>
+<nav aria-label="Sections"><div class="wrap"><div role="tablist" aria-label="Sections">
+<button role="tab" id="tab-summary" aria-controls="summary-panel">Summary</button>
+<button role="tab" id="tab-us" aria-controls="us-panel">United States</button>
+<button role="tab" id="tab-australia" aria-controls="australia-panel">Australia</button>
+</div></div></nav>
+<main class="wrap">
+<div role="tabpanel" id="summary-panel" aria-labelledby="tab-summary" tabindex="-1"><div id="news"></div><div id="overview"></div></div>
+<div role="tabpanel" id="us-panel" aria-labelledby="tab-us" tabindex="-1" hidden></div>
+<div role="tabpanel" id="australia-panel" aria-labelledby="tab-australia" tabindex="-1" hidden></div>
+<noscript><p>This page needs JavaScript to show the list.</p></noscript>
+</main>
+<footer><div class="wrap"><p>The descriptions are short summaries, not legal advice. Read the official document before you rely on an entry.</p></div></footer>
+<script src="data.js"></script>
+<script src="news.js"></script>
+<script>
+{
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const safe = u => /^https:\/\//.test(u) ? esc(u) : "#";
+const n = new Date(), today = [n.getFullYear(), n.getMonth() + 1, n.getDate()].map(x => String(x).padStart(2, "0")).join("-");
+const MON = "January February March April May June July August September October November December".split(" ");
+const day = d => { const [y, m, x] = d.split("-").map(Number); return x + " " + MON[m - 1] + " " + y; };
+const TYPES = [["chg", "Recent changes"], ["bill", "Bills"], ["act", "Acts"], ["reg", "Regulations and lists"], ["prop", "Proposals and policy"]];
+const AREAS = [["exp", "Export controls", "Rules on goods, software and technology leaving the country."], ["san", "Sanctions", "Restrictions on dealing with countries, people, companies and ships."]];
+const areaOf = i => i.area || "exp";
+const TABS = { summary: null, us: "US", australia: "AU" }, NAME = { US: "United States", AU: "Australia" };
+const TABOF = { US: "us", AU: "australia" };
+const byId = Object.fromEntries(ITEMS.map(i => [i.id, i]));
+const state = { us: {}, australia: {} };
+const link = ([t, u]) => `<a href="${safe(u)}" target="_blank" rel="noopener">${esc(t)}</a>`;
+
+/* Works out what an entry's status is today. */
+function status(i) {
+  if (i.until && i.until <= today) return ["ended", i.gone || "Ended"];
+  if (i.t.includes("bill")) return [i.stage === 5 ? "force" : "pending", i.status];
+  if (i.t.includes("prop")) return ["pending", i.status];
+  if (i.eff && i.eff > today) return ["soon", "Starts " + day(i.eff)];
+  return ["force", i.status || (i.t[0] === "chg" ? "In effect" : "In force")];
+}
+const open = i => i.com && i.com >= today;
+
+/* "Amended: ..." becomes a label with its text; a line without a label is shown as is. */
+const sec = s => { s = s.replace(/(§|No\.|Nos\.|\bss?|\bregs?|\bcll?|\bschs?|\bpts?|\bdiv) (?=[\dIVX])/g, "$1\u00a0"); const m = s.match(/^([^:.]{1,60}): (.*)$/); return `<p>${m ? `<b>${esc(m[1])}</b> ${esc(m[2])}` : esc(s)}</p>`; };
+const regNames = i => (i.reg || "").split(/ and /).map(x => x.split(",")[0]);
+/* The filter lists every law or regulation named by at least two entries. The rest can be searched. */
+const REGS = Object.entries(ITEMS.flatMap(i => i.reg ? regNames(i) : []).reduce((a, x) => (a[x] = (a[x] || 0) + 1, a), {})).filter(([x, c]) => c > 1 && x !== "None amended").map(([x]) => x).sort();
+
+function row(i, k) {
+  const [st, label] = status(i), bill = i.t.includes("bill"), d = [];
+  if (i.date) d.push((bill ? "Last action " : i.t.includes("prop") ? "Published " : "Made or published ") + day(i.date));
+  if (i.eff && st !== "soon" && i.eff !== i.date) d.push((st === "ended" ? "Started " : "Since ") + day(i.eff));
+  if (i.until && st !== "ended") { const u = new Date(i.until + "T12:00:00"); u.setDate(u.getDate() - 1); d.push("Runs through " + u.getDate() + " " + MON[u.getMonth()] + " " + u.getFullYear()); }
+  const inds = i.ind.includes("all") ? ["All industries"] : i.ind.map(x => INDUSTRIES[x] || "Other goods");
+  return `<tr ${k === i.t[0] ? `id="${esc(i.id)}" ` : ""}tabindex="-1"><td><h3>${esc(i.title)}</h3><p class="meta">${esc(i.ref)}. ${esc(i.by)}</p><p class="sum">${esc(i.sum)}</p>${i.note ? `<p class="small muted">${esc(i.note)}.</p>` : ""}<p class="links">${i.links.map(link).join("")}</p></td>
+${i.j === "US" ? `<td data-l="Regulation or act"><b>${esc(i.reg)}</b></td>` : ""}<td data-l="Sections affected" class="sec">${(i.sec || []).map(sec).join("")}</td><td data-l="Status"><span class="st ${st}">${esc(label)}</span>${bill ? `<div class="pips" role="img" aria-label="Stage ${i.stage} of 5">${[1, 2, 3, 4, 5].map(x => `<i class="${x <= i.stage ? "on" : ""}"></i>`).join("")}</div>` : ""}${d.map(x => `<div class="small muted">${esc(x)}</div>`).join("")}${i.com ? `<div class="small ${open(i) ? "open" : "muted"}">${open(i) ? "Comments open to " : "Comments closed "}${day(i.com)}</div>` : ""}</td>
+<td data-l="Industries" class="small">${esc(inds.join(", "))}</td></tr>`;
+}
+
+function fits(i, f) {
+  if (f.area && areaOf(i) !== f.area) return false;
+  if (f.ind && !i.ind.includes(f.ind) && !i.ind.includes("all")) return false;
+  if (f.reg && !regNames(i).includes(f.reg)) return false;
+  if (f.st === "open" ? !open(i) : f.st && status(i)[0] !== f.st) return false;
+  const hay = [i.title, i.ref, i.by, i.sum, i.note, i.reg, (i.sec || []).join(" "), i.ind.map(x => INDUSTRIES[x]).join(" ")].join(" ").toLowerCase();
+  return !f.q || f.q.toLowerCase().split(/\s+/).every(w => hay.includes(w));
+}
+
+function list(tab, keep) {
+  const j = TABS[tab], f = state[tab], p = $("#" + tab + "-panel"), base = ITEMS.filter(i => i.j === j);
+  const hits = base.filter(i => fits(i, f)).sort((a, b) => (b.date || "").localeCompare(a.date || ""));
+  const filtered = f.q || f.ind || f.st || f.reg, was = keep || $$("details[open]", p).map(d => d.id);
+  $(".chips", p).innerHTML = [["", "Both"], ...AREAS].map(([k, l]) => `<button class="chip" data-area="${k}" aria-pressed="${(f.area || "") === k}">${l} (${base.filter(i => fits(i, { ...f, area: k })).length})</button>`).join("");
+  $(".count", p).innerHTML = `<span role="status">${hits.length === base.length ? `${base.length} entries` : `${hits.length} of ${base.length} entries`}, newest first</span><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button>${filtered || f.area ? `<button class="lnk" data-clear>Clear filters</button>` : ""}`;
+  const head = `<thead><tr><th scope="col">Document</th>${j === "US" ? `<th scope="col">Regulation or act</th>` : ""}<th scope="col">Sections affected</th><th scope="col">Status and dates</th><th scope="col">Industries</th></tr></thead>`;
+  const none = (a, k) => !filtered && j === "AU" && a === "san" && k === "bill" ? `<p class="empty">No bills named as sanctions bills were before Parliament when this page was checked. The draft Autonomous Sanctions Bill 2026 is under Proposals and policy.</p>` : "";
+  $(".out", p).innerHTML = AREAS.filter(([a]) => !f.area || f.area === a).map(([a, name, about]) => {
+    const inArea = hits.filter(i => areaOf(i) === a);
+    /* An entry with two types, such as a new Act, is listed in both groups. */
+    const groups = TYPES.map(([k, l]) => {
+      const g = inArea.filter(i => i.t.includes(k)), id = `${tab}-${a}-${k}`, empty = none(a, k);
+      if (!g.length && !empty) return "";
+      const last = g.find(i => i.date);
+      return `<details id="${id}" ${filtered || was.includes(id) ? "open" : ""}><summary><h3 id="${id}-h">${l}</h3><span class="small muted">${g.length} ${g.length === 1 ? "entry" : "entries"}${last && k !== "reg" && k !== "act" ? `<br>Latest ${day(last.date)}` : ""}</span></summary><div class="body">${empty}${g.length ? `${k === "bill" ? `<p class="small muted" style="margin-bottom:12px">Stage bars: introduced, in or through committee, passed one chamber, passed both, law.</p>` : ""}<table class="reg ${j === "US" ? "wide" : "au"}" aria-labelledby="${id}-h">${head}<tbody>${g.map(i => row(i, k)).join("")}</tbody></table>` : ""}</div></details>`;
+    }).join("");
+    return `<div class="area" id="${tab}-${a}"><h2>${name}</h2><p class="muted">${about}</p>${groups || `<p class="empty">No ${name.toLowerCase()} entries match these filters.</p>`}</div>`;
+  }).join("");
+}
+
+function shell(tab) {
+  const j = TABS[tab], p = $("#" + tab + "-panel");
+  p.innerHTML = `<h2>${NAME[j]}</h2><div class="tools ${j === "US" ? "four" : ""}"><label>Search<input type="search" id="${tab}-q" data-f="q" placeholder="${j === "US" ? "Title, topic or section, such as 126.1" : "Title, topic or section, such as 13E"}" autocomplete="off"></label>${j === "US" ? `<label>Regulation or act<select id="${tab}-law" data-f="reg"><option value="">All</option>${REGS.map(x => `<option>${esc(x)}</option>`).join("")}</select></label>` : ""}
+<label>Industry<select id="${tab}-ind" data-f="ind"><option value="">All</option>${Object.entries(INDUSTRIES).map(([k, l]) => `<option value="${k}">${l}</option>`).join("")}</select></label>
+<label>Status<select id="${tab}-st" data-f="st"><option value="">Any</option><option value="force">In effect</option><option value="soon">Not started yet</option><option value="pending">Bill or proposal</option><option value="open">Open for comment</option><option value="ended">Ended</option></select></label></div>
+<div class="chips" role="group" aria-label="Show export controls, sanctions or both"></div><div class="count"></div><div class="out"></div>
+<section><h2>Official places to check for updates</h2><ul class="plain">${SOURCES[j].map(([t, u, d]) => `<li>${link([t, u])}. ${esc(d)}.</li>`).join("")}</ul></section>`;
+  p.addEventListener("input", e => { const k = e.target.dataset.f; if (k) { state[tab][k] = e.target.value.trim(); list(tab); } });
+  p.addEventListener("click", e => {
+    const c = e.target.closest("[data-area]"), all = e.target.closest("[data-all]");
+    if (c) { state[tab].area = c.dataset.area; list(tab); $(`[data-area="${c.dataset.area}"]`, p).focus({ preventScroll: true }); }
+    if (all) $$("details", p).forEach(d => d.open = !!all.dataset.all);
+    if (e.target.closest("[data-clear]")) { set(tab, {}, []); $("#" + tab + "-q").focus({ preventScroll: true }); }
+  });
+  list(tab);
+}
+function set(tab, f, keep) {
+  state[tab] = { ...f };
+  $$("[data-f]", $("#" + tab + "-panel")).forEach(e => e.value = f[e.dataset.f] || "");
+  list(tab, keep);
+}
+
+function summary() {
+  const age = Math.round((new Date(today) - new Date(CHECKED)) / 864e5), next = DATES.filter(x => x.d >= today).sort((a, b) => a.d.localeCompare(b.d));
+  const go = (id, t) => `<button class="lnk" data-go="${esc(id)}">${esc(t)}</button>`;
+  const cell = (k, j) => { const c = ITEMS.filter(i => i.j === j && fits(i, { ind: k, area: "exp" })).length;
+    return `<td data-l="${NAME[j]}">${esc(BY_INDUSTRY[k][j])}<br><button class="lnk small" data-tab="${TABOF[j]}" data-ind="${k}">See ${c} entries</button></td>`; };
+  const fold = (id, title, note, body, open) => `<details ${open ? "open" : ""}><summary><h2 id="${id}">${title}</h2><span class="small muted">${note}</span></summary><div class="body">${body}</div></details>`;
+  const many = (c, one, more) => `${c} ${c === 1 ? one : more}`;
+  $("#overview").innerHTML = `${age > 14 ? `<p class="stale">This page was last checked ${age} days ago. Newer changes may be missing.</p>` : ""}
+<p class="muted" style="margin-bottom:8px">Last checked ${day(CHECKED)}</p><p class="finding">${esc(HEADLINE)}</p><div class="count" style="margin-bottom:12px"><button class="lnk" data-all="1">Open all</button><button class="lnk" data-all="">Close all</button></div>
+${AREAS.map(([a, name]) => fold(`s-${a}`, `${name}: look at these first`, many(TOP.filter(x => areaOf(byId[x.id]) === a).length, "entry", "entries"), `<table class="top" aria-labelledby="s-${a}"><thead><tr><th scope="col">Document</th><th scope="col">Why it matters</th><th scope="col">Status</th></tr></thead><tbody>${TOP.filter(x => areaOf(byId[x.id]) === a).map(x => { const i = byId[x.id], s = status(i); return `<tr><td>${go(i.id, i.title)}<div class="small muted">${NAME[i.j]}</div></td><td><div style="max-width:60ch">${esc(x.text)}</div></td><td data-l="Status"><span class="st ${s[0]}">${esc(s[1])}</span></td></tr>`; }).join("")}</tbody></table>`, a === "exp")).join("")}
+${fold("s-dates", "Key dates ahead", next.length ? `${many(next.length, "date", "dates")}<br>Next ${day(next[0].d)}` : "", `${next.length ? `<table aria-labelledby="s-dates"><thead><tr><th scope="col">Date</th><th scope="col">Country</th><th scope="col">What happens</th></tr></thead><tbody>${next.map(x => `<tr><td class="num"><b>${day(x.d)}</b>${x.calc ? " *" : ""}</td><td class="num">${NAME[x.j]}</td><td>${go(x.id, x.text)}</td></tr>`).join("")}</tbody></table>${next.some(x => x.calc) ? `<p class="small muted" style="margin-top:10px">* Counted from the publication or start date. Confirm it in the document.</p>` : ""}` : `<p class="empty">No listed dates are left. Check the official sources for new ones.</p>`}`)}
+${fold("s-ind", "Export controls: what changed for each industry", many(Object.keys(INDUSTRIES).length, "industry", "industries"), `<table aria-labelledby="s-ind"><thead><tr><th scope="col">Industry</th><th scope="col">United States</th><th scope="col">Australia</th></tr></thead><tbody>${Object.entries(INDUSTRIES).map(([k, l]) => `<tr><td style="width:18%"><b>${l}</b></td>${cell(k, "US")}${cell(k, "AU")}</tr>`).join("")}</tbody></table><p class="small muted" style="margin-top:10px">The entry counts include documents that apply to all industries. Sanctions are not counted here because most apply to everyone.</p>`)}
+${fold("s-cov", "What this page covers", "", `<ul class="plain"><li>Main changes since January 2026, bills now before the U.S. Congress and the Australian Parliament, and the main laws and regulations behind them.</li><li>Bills were found mainly by their titles, so sections inside larger bills may be missing. That includes the U.S. annual defence bill, H.R. 11244, which fell short of a two-thirds House vote on 16 December.</li><li>U.S. sanctions bills are those that a committee has approved or a chamber has passed, plus six earlier-stage bills. More than 80 others that have only been introduced are left out.</li><li>Sanctions entries cover laws, programs and rule changes, not every person or company listed. Always screen names against the official lists.</li><li>Section references on the United States tab come from the amending instructions in each Federal Register rule, or from the latest bill text on GovInfo. S. 6061 has no published text yet. Subparagraphs are shortened in places, and changes to authority citations are left out.</li><li>Section references on the Australia tab come from the text on the Federal Register of Legislation, and from the explanatory statement for the Defence and Strategic Goods List. Long-standing laws show their main provisions. Section numbers for four Australian bills could not be confirmed.</li><li>Descriptions come mostly from official summaries, not a full reading of each document.</li><li>Three U.S. rules were on public inspection on 21 December and were due to be published on 22 December.</li><li>Both country pages are checked every day at 6 am Sydney time, and the news at 6 am and 3 pm. Australian bills and DFAT notices block automatic checks, so changes there may appear later.</li></ul>`)}`;
+}
+
+/* News slides: swipe, dots, arrows, and a slow automatic slide that stops when someone uses it. */
+function news() {
+  const list = typeof NEWS === "undefined" ? [] : NEWS, box = $("#news"); if (!list.length) return;
+  const arrow = d => `<svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="${d}"/></svg>`;
+  box.innerHTML = `<section class="news" aria-roledescription="carousel" aria-labelledby="news-h"><div class="head"><h2 id="news-h">Export control news</h2><span class="small muted">Updated ${esc(NEWS_UPDATED)}</span></div>
+<div class="track">${list.map((x, k) => `<article class="slide" role="group" aria-roledescription="slide" aria-label="${k + 1} of ${list.length}"><h3><a href="${safe(x.url)}" target="_blank" rel="noopener">${esc(x.title)}</a></h3><p>${esc(x.sum)}</p><div class="src"><b>${esc(x.source)}</b>, ${day(x.date)}<div>${esc((x.place || []).join(", "))}</div><div class="small muted">${esc(x.ind.join(", "))}</div></div></article>`).join("")}</div>
+<div class="bar"><button id="news-play" style="justify-self:start"></button><div class="dots">${list.map((x, k) => `<button data-to="${k}" aria-label="Story ${k + 1}"><i></i></button>`).join("")}</div><div class="step"><button data-by="-1" aria-label="Previous story">${arrow("M14 4l-7 7 7 7")}</button><button data-by="1" aria-label="Next story">${arrow("M8 4l7 7-7 7")}</button></div></div></section>`;
+  const track = $(".track", box), slides = $$(".slide", box), play = $("#news-play"), calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  let at = 0, on = !calm, hover = false;
+  const mark = () => { slides.forEach((s, k) => s.inert = k !== at); $$("[data-to]", box).forEach((b, k) => b.setAttribute("aria-current", k === at)); };
+  const to = k => { at = (k + slides.length) % slides.length; mark(); track.scrollTo({ left: at * track.clientWidth, behavior: calm ? "instant" : "smooth" }); };
+  const auto = v => { on = v; play.textContent = v ? "Pause" : "Play"; play.setAttribute("aria-label", v ? "Pause the slides" : "Play the slides"); };
+  let settle; track.addEventListener("scroll", () => { clearTimeout(settle); settle = setTimeout(() => { if (track.clientWidth) { at = Math.round(track.scrollLeft / track.clientWidth); mark(); } }, 120); });
+  track.addEventListener("pointerdown", () => auto(false));
+  box.addEventListener("click", e => { const d = e.target.closest("[data-to]"), b = e.target.closest("[data-by]"); if (d) { auto(false); to(+d.dataset.to); } if (b) { auto(false); to(at + +b.dataset.by); } });
+  play.addEventListener("click", () => auto(!on));
+  box.addEventListener("pointerenter", () => hover = true); box.addEventListener("pointerleave", () => hover = false);
+  addEventListener("resize", () => track.scrollTo({ left: at * track.clientWidth, behavior: "instant" }));
+  setInterval(() => { if (on && !hover && !document.hidden && track.clientWidth && !(box.contains(document.activeElement) && document.activeElement !== play)) to(at + 1); }, 7000);
+  auto(on); mark();
+}
+
+function show(tab, focus) {
+  for (const t in TABS) { const on = t === tab, b = $("#tab-" + t); $("#" + t + "-panel").hidden = !on; b.setAttribute("aria-selected", on); b.tabIndex = on ? 0 : -1; if (on && focus) b.focus(); }
+}
+function open_(tab, focus) { show(tab, focus); try { history.pushState(null, "", "#" + tab); } catch {} const m = $("main"), y = m.getBoundingClientRect().top; if (y < 0) scrollTo({ top: scrollY + y - 54, behavior: "instant" }); }
+function goItem(id, push) {
+  const i = byId[id]; if (!i) return false; const tab = TABOF[i.j]; set(tab, {}, [`${tab}-${areaOf(i)}-${i.t[0]}`]); show(tab);
+  if (push) try { history.pushState(null, "", "#" + id); } catch {}
+  const r = document.getElementById(id); $$("tr.hit").forEach(x => x.classList.remove("hit")); r.classList.add("hit"); r.focus({ preventScroll: true }); r.scrollIntoView({ block: "start", behavior: "instant" }); return true;
+}
+function route() { const h = decodeURIComponent(location.hash.slice(1)); if (h in TABS) show(h); else if (!goItem(h)) show("summary"); }
+
+$$("[role=tab]").forEach(b => b.addEventListener("click", () => open_(b.id.slice(4))));
+$("[role=tablist]").addEventListener("keydown", e => {
+  const k = Object.keys(TABS), at = k.indexOf(document.activeElement.id.slice(4)), to = { ArrowRight: at + 1, ArrowLeft: at - 1, Home: 0, End: 2 }[e.key];
+  if (to !== undefined) { e.preventDefault(); open_(k[(to + 3) % 3], true); }
+});
+$("#summary-panel").addEventListener("click", e => {
+  const g = e.target.closest("[data-go]"), t = e.target.closest("[data-tab]"), all = e.target.closest("[data-all]");
+  if (all) $$("details", e.currentTarget).forEach(d => d.open = !!all.dataset.all);
+  if (g) goItem(g.dataset.go, true);
+  if (t) { set(t.dataset.tab, { ind: t.dataset.ind, area: "exp" }); open_(t.dataset.tab, true); }
+});
+addEventListener("popstate", route);
+news(); summary(); shell("us"); shell("australia"); route();
+}
+</script>
+</body>
+</html>
