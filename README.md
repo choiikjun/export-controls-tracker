@@ -13,6 +13,7 @@ A web page that lists bills, acts, regulations and policy changes on United Stat
 - `ai-bills.js` holds the counted U.S. AI bills. A script writes it from the official GovInfo bill status files, so do not edit it by hand.
 - `ai-sums.js` holds a short summary of each counted AI bill. It is kept by hand.
 - `aukus.js` holds the AUKUS panel on the Summary tab: counted bills with summaries, latest developments and news.
+- `fms.js` holds the Foreign Military Sales panel on the Summary tab: counted bills with summaries, latest developments and news. Its sales chart is worked out from `sales.js`.
 - `README.md` is this guide.
 
 ## Put it online with GitHub Pages
@@ -21,7 +22,7 @@ Anyone with the address can see a GitHub Pages site. On a free GitHub account th
 
 1. Sign in to GitHub, select **+** at the top right, then **New repository**.
 2. Name it, for example `export-controls-tracker`, choose **Public**, and select **Create repository**.
-3. Select **uploading an existing file**, drag in `index.html`, `data.js`, `sales.js`, `news.js`, `mtcr.js`, `ai.js`, `ai-bills.js`, `ai-sums.js`, `aukus.js` and `README.md`, then select **Commit changes**.
+3. Select **uploading an existing file**, drag in `index.html`, `data.js`, `sales.js`, `news.js`, `mtcr.js`, `ai.js`, `ai-bills.js`, `ai-sums.js`, `aukus.js`, `fms.js` and `README.md`, then select **Commit changes**.
 4. Open **Settings**, then **Pages**.
 5. Under **Build and deployment**, set **Source** to **Deploy from a branch**. Choose the `main` branch and the `/ (root)` folder, then select **Save**.
 6. Wait a few minutes and reload the Pages screen. It shows your address, which looks like `https://YOUR-USERNAME.github.io/export-controls-tracker/`.
