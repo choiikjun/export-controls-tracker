@@ -9,18 +9,18 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "23 December 2026, 5:50 am Sydney time";
+const NEWS_UPDATED = "23 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
-    title: "U.S. House passes chip export control bill 331 to 0",
-    sum: "The Export Controls Modernization Act now goes to President Trump, who has not said whether he will sign it. It covers advanced AI chips, chip tracking and chipmaking tools.",
-    source: "Yahoo Finance", date: "2026-12-21", place: ["United States"], ind: ["Semiconductor", "IT"],
-    url: "https://finance.yahoo.com/markets/article/house-unanimously-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214905125.html"
+    title: "Trump has not decided whether to sign the chip export bill",
+    sum: "He says he is still looking at it and worries it could push chip shares down. Both chambers passed it without opposition. It would bar licences for top AI chips to companies in China.",
+    source: "ABC News (U.S.)", date: "2026-12-22", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
+    url: "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
   },
   {
     title: "China threatens countermeasures over the U.S. chip bill",
-    sum: "China's Commerce Ministry said it will respond if the U.S. goes ahead, without naming specific steps. The bill now needs President Trump's decision, and the White House has not said what he will do.",
+    sum: "China's Commerce Ministry said it will respond if the U.S. goes ahead, without naming specific steps. The bill now needs President Trump's decision.",
     source: "Forbes", date: "2026-12-22", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
     url: "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/"
   },

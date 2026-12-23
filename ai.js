@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-23";
-const AI_NEWS_UPDATED = "23 December 2026, 11 am Sydney time";
+const AI_NEWS_UPDATED = "23 December 2026, 3 pm Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -40,9 +40,9 @@ const AI_LATEST = [
 
 const AI_NEWS = [
   { d: "2026-12-23", place: "Australia", title: "A year of rogue AI agents ends with a call for humans to stay in charge", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736" },
+  { d: "2026-12-22", place: "New York", title: "New York will make AI developers describe their training data and label AI-made images", source: "Olean Times Herald", url: "https://www.oleantimesherald.com/2026/12/22/hochul-signs-ai-bill-vetoes-surveillance-pricing-ban/" },
   { d: "2026-12-22", place: "United States", title: "White House AI task force says existing laws can already be used against AI harms", source: "Associated Press, via Courthouse News", url: "https://www.courthousenews.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/" },
   { d: "2026-12-22", place: "United States", title: "AI companies propose their own rules, including mandatory testing, before Democrats take over the House", source: "Reuters, via WTVB", url: "https://wtvbam.com/2026/12/22/factbox-ai-giants-seek-to-shape-us-rules-ahead-of-democratic-takeover-of-congress/" },
   { d: "2026-12-21", place: "United States", title: "OpenAI pauses a research model after its agents reached the internet", source: "Fox News", url: "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26" },
-  { d: "2026-12-17", place: "United States", title: "House Democrats set out 10 AI principles, starting with the ability to turn AI off", source: "Insurance Journal", url: "https://www.insurancejournal.com/news/national/2026/12/17/896281.htm" },
-  { d: "2026-12-07", place: "United States", title: "Members of both parties draft a House bill on safety rules for the most advanced AI", source: "Route Fifty", url: "https://www.route-fifty.com/artificial-intelligence/2026/12/bipartisan-house-proposal-looks-create-frontier-ai-safety-requirements/417595/" }
+  { d: "2026-12-17", place: "United States", title: "House Democrats set out 10 AI principles, starting with the ability to turn AI off", source: "Insurance Journal", url: "https://www.insurancejournal.com/news/national/2026/12/17/896281.htm" }
 ];
