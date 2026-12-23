@@ -9,20 +9,20 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "23 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "24 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
-    title: "Trump has not decided whether to sign the chip export bill",
-    sum: "He says he is still looking at it and worries it could push chip shares down. Both chambers passed it without opposition. It would bar licences for top AI chips to companies in China.",
-    source: "ABC News (U.S.)", date: "2026-12-22", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
-    url: "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+    title: "Trump warns chip export bill could start a trade war",
+    sum: "His comments hint at a veto. Congress passed the bill without opposition. It would tighten chip licences and press allies to limit chipmaking tool exports. He has until the end of the year to act.",
+    source: "Axios", date: "2026-12-23", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
+    url: "https://www.axios.com/2026/12/23/trump-china-chips-veto"
   },
   {
-    title: "China threatens countermeasures over the U.S. chip bill",
-    sum: "China's Commerce Ministry said it will respond if the U.S. goes ahead, without naming specific steps. The bill now needs President Trump's decision.",
-    source: "Forbes", date: "2026-12-22", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
-    url: "https://www.forbes.com/sites/siladityaray/2026/12/22/china-threatens-retaliation-after-congress-passes-sweeping-ai-chip-export-curbs/"
+    title: "China weighs wider rare earth export limits, or a full ban",
+    sum: "The step would answer the U.S. chip bill, according to two people familiar with the matter. No decision has been announced.",
+    source: "Reuters, via CTV News", date: "2026-12-23", place: ["China", "United States"], ind: ["Natural resources", "Semiconductor"],
+    url: "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
   },
   {
     title: "EU and Netherlands object to U.S. chipmaking tool limits",
