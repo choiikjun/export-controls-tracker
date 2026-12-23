@@ -187,8 +187,6 @@ const AI_BILLS_US = { congress: "119", scanned: 18113, latest: "2026-12-17", row
   ["hr8094", "AI Foundation Model Transparency Act of 2026", "intro", "2026-03-26", "2026-03-26", 1],
   ["hr7058", "Foreign Adversary AI Risk Assessment and Diplomacy Act", "cmte", "2026-01-14", "2026-03-26", 0],
   ["s4214", "Artificial Intelligence Data Center Moratorium Act", "intro", "2026-03-25", "2026-03-25", 0],
-  ["s4179", "AI/AN CAPTA", "intro", "2026-03-24", "2026-03-24", 1],
-  ["hr8048", "AI/AN CAPTA", "intro", "2026-03-24", "2026-03-24", 0],
   ["hr8037", "Protect American AI Act of 2026", "intro", "2026-03-24", "2026-03-24", 0],
   ["hr8031", "GUARDRAILS Act", "intro", "2026-03-20", "2026-03-20", 0],
   ["s4154", "Research and Oversight of AI in Courts Act of 2026", "intro", "2026-03-19", "2026-03-19", 1],
