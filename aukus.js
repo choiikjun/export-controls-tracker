@@ -8,7 +8,7 @@
   Set AUKUS_CHECKED when both bill counts are refreshed, and AUKUS_NEWS_UPDATED when the news is.
 */
 const AUKUS_CHECKED = "2026-12-23";
-const AUKUS_NEWS_UPDATED = "23 December 2026, 3 pm Sydney time";
+const AUKUS_NEWS_UPDATED = "24 December 2026, 6 am Sydney time";
 
 const AUKUS_US = [
   ["s1071", "National Defense Authorization Act for Fiscal Year 2026", "law", "2025-03-14", "2025-12-18", 0, "The yearly defence law. Section 1085, the AUKUS Improvement Act, makes it easier to pass U.S. defence items between approved users in Australia and the UK without separate U.S. consent."],
@@ -24,7 +24,7 @@ const AUKUS_US = [
   ["s4709", "UNLOCK AUKUS Act (Senate)", "cmte", "2026-06-08", "2026-07-27", 1, "Aims to let more defence technology move freely between the three countries. It would narrow the limit in section 38(l) of the Arms Export Control Act on what the AUKUS exemption covers."],
   ["s2130", "AUKUS Improvement Act of 2025 (Senate)", "cmte", "2025-06-18", "2025-10-30", 1, "Aims to simplify AUKUS defence trade. It would drop some U.S. consent and certification steps for Australia and the UK. A version became law in section 1085 of the 2026 defence law."],
   ["hr3068", "Bill to modify AUKUS defense trade cooperation", "cmte", "2025-04-29", "2025-07-22", 0, "Aims to widen the AUKUS licence exemption, including for some missile technology. It would also end the policy of presuming refusal for sensitive missile exports to close allies."],
-  ["s4784", "National Defense Authorization Act for Fiscal Year 2027 (Senate)", "cmte", "2026-06-15", "2026-07-27", 0, "The Senate version of the 2027 defence bill. It would update the Pentagon's AUKUS plan and review security rules that slow AUKUS participants."],
+  ["s4784", "National Defense Authorization Act for Fiscal Year 2027 (Senate)", "cmte", "2026-06-15", "2026-12-20", 0, "The Senate version of the 2027 defence bill. It would update the Pentagon's AUKUS plan and review security rules that slow AUKUS participants. It was blocked in the Senate on 20 December 2026, 56 to 42."],
   ["hr11244", "National Defense Authorization Act for Fiscal Year 2027 (compromise)", "intro", "2026-12-08", "2026-12-16", 0, "The agreed 2027 defence bill, which would let Australia buy three in-service submarines and narrow the exemption's limits. It failed in the House on 16 December 2026, 205 to 216, when it needed two-thirds."],
   ["hr9517", "UNLOCK AUKUS Act (House)", "intro", "2026-06-29", "2026-06-29", 1, "The House version of S. 4709. It would narrow the limit in the Arms Export Control Act on what can move under the AUKUS exemption."],
   ["hr5013", "AUKUS Improvement Act of 2025 (House)", "intro", "2025-08-22", "2025-08-22", 1, "The House version of S. 2130. It would simplify transfers of U.S. defence items within Australia and the UK. A version became law in the 2026 defence law."],
@@ -48,6 +48,7 @@ const AUKUS_NOTE = {
 };
 
 const AUKUS_LATEST = [
+  { d: "2026-12-20", j: "US", text: "The Senate version of the 2027 defence bill was blocked, 56 to 42, when it needed 60 votes. The Senate has finished for the year.", go: "us-ndaa27-s" },
   { d: "2026-12-18", j: "AU", text: "41 grants worth more than $17 million went to defence suppliers. Seven support the submarine program.", go: "au-didg" },
   { d: "2026-12-17", place: "United Kingdom", text: "The UK's year in review reports a £600 million Rolls-Royce contract for reactor facilities. It plans to start building its first SSN-AUKUS submarine in late 2027.", url: "https://www.gov.uk/government/news/from-commitment-to-capability-aukus-progress-in-2026" },
   { d: "2026-12-16", j: "US", text: "The 2027 defence bill, which would let Australia buy three in-service submarines, fell short in a House vote.", go: "us-ndaa27-h" },
@@ -56,11 +57,11 @@ const AUKUS_LATEST = [
   { d: "2026-11-30", j: "AU", text: "A South Australian company won the first direct contract to supply the UK submarine program.", go: "au-mtsa" },
   { d: "2026-10-29", j: "AU", text: "Safeguards rules now take account of the AUKUS Naval Nuclear Propulsion Agreement.", go: "au-nnpregs" },
   { d: "2026-10-27", j: "US", text: "USS Colorado was named the first U.S. submarine to rotate through Western Australia, from late 2027.", go: "us-colorado" },
-  { d: "2026-10-23", j: "US", text: "Work began on a Mississippi submarine parts plant that Australia is helping to fund.", go: "us-propulsor" },
-  { d: "2026-07-27", j: "US", text: "The UNLOCK AUKUS Act, which would widen what can move without a licence, reached the Senate calendar.", go: "us-s4709" }
+  { d: "2026-10-23", j: "US", text: "Work began on a Mississippi submarine parts plant that Australia is helping to fund.", go: "us-propulsor" }
 ];
 
 const AUKUS_NEWS = [
+  { d: "2026-12-23", place: "Australia", title: "New naval shipbuilding plan confirms Osborne will build Australia's nuclear-powered submarines", source: "Department of Defence, via The National Tribune", url: "https://www.nationaltribune.com.au/delivering-australia-s-maritime-future-through-continuous-naval-shipbuilding-and-sustainment" },
   { d: "2026-12-22", place: "United States and Australia", title: "U.S. auditors say Virginia class submarines are about three years late, adding to doubts about Australia's boats", source: "The Nightly", url: "https://thenightly.com.au/politics/us-government-report-warns-aukus-submarine-program-delays-will-worsen-c-23330577" },
   { d: "2026-12-22", place: "United States and Australia", title: "More than 230 Australians train at Pearl Harbor to maintain nuclear submarines from 2027", source: "The Defense Post", url: "https://thedefensepost.com/2026/12/22/us-navy-australian-nuclear-submarines/" },
   { d: "2026-12-22", place: "South Korea", title: "Korea could contribute to Australia's submarine effort, Australian ambassador says", source: "The Korea Times", url: "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-could-contribute-to-australias-aukus-submarine-effort-envoy-says" },
