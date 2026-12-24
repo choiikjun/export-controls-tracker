@@ -7,7 +7,7 @@
     AUKUS_NEWS   news about AUKUS, newest first, in our own words
   Set AUKUS_CHECKED when both bill counts are refreshed, and AUKUS_NEWS_UPDATED when the news is.
 */
-const AUKUS_CHECKED = "2026-12-23";
+const AUKUS_CHECKED = "2026-12-24";
 const AUKUS_NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
 
 const AUKUS_US = [
@@ -61,7 +61,7 @@ const AUKUS_LATEST = [
 ];
 
 const AUKUS_NEWS = [
-  { d: "2026-12-23", place: "Australia", title: "New naval shipbuilding plan confirms Osborne will build Australia's nuclear-powered submarines", source: "Department of Defence, via The National Tribune", url: "https://www.nationaltribune.com.au/delivering-australia-s-maritime-future-through-continuous-naval-shipbuilding-and-sustainment" },
+  { d: "2026-12-23", place: "Australia", title: "New naval shipbuilding plan confirms Osborne will build Australia's nuclear-powered submarines", source: "Defence Ministers", url: "https://www.minister.defence.gov.au/media-releases/2026-12-23/delivering-australias-maritime-future-through-continuous-naval-shipbuilding-sustainment" },
   { d: "2026-12-22", place: "United States and Australia", title: "U.S. auditors say Virginia class submarines are about three years late, adding to doubts about Australia's boats", source: "The Nightly", url: "https://thenightly.com.au/politics/us-government-report-warns-aukus-submarine-program-delays-will-worsen-c-23330577" },
   { d: "2026-12-22", place: "United States and Australia", title: "More than 230 Australians train at Pearl Harbor to maintain nuclear submarines from 2027", source: "The Defense Post", url: "https://thedefensepost.com/2026/12/22/us-navy-australian-nuclear-submarines/" },
   { d: "2026-12-22", place: "South Korea", title: "Korea could contribute to Australia's submarine effort, Australian ambassador says", source: "The Korea Times", url: "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-could-contribute-to-australias-aukus-submarine-effort-envoy-says" },

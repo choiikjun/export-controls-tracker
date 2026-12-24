@@ -9,7 +9,7 @@
     FMS_NEWS    news about U.S. arms sales, newest first, in our own words
   Set FMS_CHECKED when the bills and sales are refreshed, and FMS_NEWS_UPDATED when the news is.
 */
-const FMS_CHECKED = "2026-12-23";
+const FMS_CHECKED = "2026-12-24";
 const FMS_NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
 
 const FMS_BILLS = [
