@@ -23,7 +23,7 @@
     links   [label, address] pairs. The first one is the main official source.
   Set CHECKED to the day you last checked the sources.
 */
-const CHECKED = "2026-12-24";
+const CHECKED = "2026-12-25";
 
 const INDUSTRIES = {
   aero: "Aerospace and defence",
@@ -47,12 +47,12 @@ const minister = p => ["Defence Ministers", "https://www.minister.defence.gov.au
 const aph = b => ["Parliament of Australia", "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=" + b];
 
 /* Summary tab: headline and the items that need attention first. */
-const HEADLINE = "Australia's new control list is in force, and a U.S. chip bill is waiting on the President";
+const HEADLINE = "Australia's new control list is in force, and the U.S. President says he will sign the chip bill";
 const TOP = [
   { id: "au-dsgl26", text: "Check your items against the new list. It replaces the 2024 list and has 33 new controls, including advanced computing chips, quantum computing parts, chipmaking equipment and metal 3D printing." },
-  { id: "us-s6088", text: "Both chambers have passed it. If it becomes law, it will require licences for advanced AI chips going to countries of concern and raise the maximum civil penalty from $300,000 to $1.2 million. The President has hinted at a veto." },
+  { id: "us-s6088", text: "Both chambers have passed it. If it becomes law, it will require licences for advanced AI chips going to countries of concern and raise the maximum civil penalty from $300,000 to $1.2 million. The President says he will sign it." },
   { id: "us-el-dec", text: "47 entries were added, mostly over diversion of advanced chips. Screen customers now, because it applied before publication." },
-  { id: "us-affil", text: "The pause on extending restrictions to affiliates of listed companies runs through 10 January 2027 unless it is extended again." },
+  { id: "us-affil", text: "The pause on extending restrictions to affiliates of listed companies still ends on 10 January 2027. The U.S. and China have extended their trade truce to July, but no notice has extended this pause yet." },
   { id: "us-graham", text: "New since September. The President has waived most of its measures, so check Executive Order 14436 to see what applies." },
   { id: "us-iran-sep", text: "Several long-standing Iran authorisations were suspended in August and September. Transactions that relied on them are no longer authorised." },
   { id: "us-cubareg", text: "A new set of Cuba regulations now sits beside the older ones, which were also tightened on 30 September." },
@@ -240,7 +240,7 @@ const ITEMS = [
   /* ---------------- UNITED STATES: bills ---------------- */
   { id: "us-s6088", also: "ai", j: "US", reg: "ECRA",
     sec: ["Would add: § 1758A", "Would amend: § 1756 (50 U.S.C. 4815), new (e), (f); § 1760(c)(1)(A) and new (g) (50 U.S.C. 4819)", "Also amends: Fentanyl Sanctions Act § 7234 (21 U.S.C. 2334)", "Separate provisions: bill §§ 3, 4 and 6 on chipmaking equipment, chip security and AI model extraction"],
-    t: ["bill"], title: "Export Controls Modernization Act of 2026", ref: "S. 6088", by: "119th Congress", date: "2026-12-21", stage: 4, status: "Passed both chambers, awaiting the President", ind: ["semi", "it"], note: "Once the bill is presented, the President has 10 days to act, not counting Sundays. This Congress ends on 3 January 2027",
+    t: ["bill"], title: "Export Controls Modernization Act of 2026", ref: "S. 6088", by: "119th Congress", date: "2026-12-21", stage: 4, status: "Passed both chambers, presented to the President", ind: ["semi", "it"], note: "Presented to the President on 21 December. He has 10 days to act, not counting Sundays, so until 1 January 2027",
     sum: "Requires licences for advanced AI chips to countries of concern and bans licences for the most powerful ones. Requires rules on remote access within 60 days, controls on key chipmaking equipment within 150 days, and chip security measures. Raises maximum civil penalties to $1.2 million or four times the transaction value. The House passed it 331 to 0 on 21 December.", links: [gov("s6088enr"), ["House vote record", "https://clerk.house.gov/Votes"], cong("s", 6088)] },
   { id: "us-s1744", also: "fms", j: "US", reg: "AECA",
     sec: ["Would amend: § 3(b)(2), (d) (22 U.S.C. 2753); § 21(e)(2)(A), (h) (2761); § 36(b), (c), (d)(2)(A) (2776); § 62(c)(1) (2796a); § 63(a)(2) (2796b)"],

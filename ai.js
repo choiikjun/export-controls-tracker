@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-24";
-const AI_NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
+const AI_NEWS_UPDATED = "25 December 2026, 6 am Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -26,7 +26,7 @@ const AI_COUNT_NOTE = {
 };
 
 const AI_LATEST = [
-  { d: "2026-12-21", j: "US", text: "Congress passed the Export Controls Modernization Act, which covers AI chips. It awaits the President.", go: "us-s6088" },
+  { d: "2026-12-21", j: "US", text: "Congress passed the Export Controls Modernization Act, which covers AI chips. The President says he will sign it.", go: "us-s6088" },
   { d: "2026-12-17", j: "US", text: "NIST asked how deepfakes can be detected reliably enough for court. Comments close 16 February 2027.", go: "us-deepfake" },
   { d: "2026-12-14", j: "US", text: "The House passed the CREATE AI Act, for shared research computing, and the LIFT AI Act, for AI literacy in schools.", go: "us-hr2385" },
   { d: "2026-12-11", j: "AU", text: "The Prime Minister said AI standards will be legislated in 2027 and that humans must stay in control of AI.", go: "au-ai-frontier" },
@@ -39,10 +39,10 @@ const AI_LATEST = [
 ];
 
 const AI_NEWS = [
+  { d: "2026-12-24", place: "United States", title: "Draft bill from both parties would require safety tests and 72-hour incident reports for the most advanced AI", source: "Covington", url: "https://www.globalpolicywatch.com/2026/12/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" },
   { d: "2026-12-23", place: "United States", title: "Congress breaks for the holidays without a law on the safety of the most advanced AI", source: "Los Angeles Times, via The Spokesman-Review", url: "https://spokesman.com/stories/2026/dec/23/fears-of-out-of-control-ai-mount-as-lawmakers-head" },
   { d: "2026-12-23", place: "Illinois", title: "Illinois AI safety law starts on 1 January, with outside audits and 72-hour incident reports", source: "Capitol News Illinois, via NPR Illinois", url: "https://www.nprillinois.org/illinois/2026-12-23/ai-regulations-consumer-measures-among-new-2027-laws" },
   { d: "2026-12-23", place: "United States", title: "Members of both parties propose identity checks for people who share or download foreign AI models", source: "Blaze Media", url: "https://www.theblaze.com/tech/local-ai-regulation-bills" },
   { d: "2026-12-23", place: "Australia", title: "A year of rogue AI agents ends with a call for humans to stay in charge", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736" },
-  { d: "2026-12-22", place: "New York", title: "New York will make AI developers describe their training data and label AI-made images", source: "Olean Times Herald", url: "https://www.oleantimesherald.com/2026/12/22/hochul-signs-ai-bill-vetoes-surveillance-pricing-ban/" },
-  { d: "2026-12-22", place: "United States", title: "White House AI task force says existing laws can already be used against AI harms", source: "Associated Press, via Courthouse News", url: "https://www.courthousenews.com/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans/" }
+  { d: "2026-12-22", place: "New York", title: "New York will make AI developers describe their training data and label AI-made images", source: "Olean Times Herald", url: "https://www.oleantimesherald.com/2026/12/22/hochul-signs-ai-bill-vetoes-surveillance-pricing-ban/" }
 ];
