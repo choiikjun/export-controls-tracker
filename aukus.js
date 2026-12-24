@@ -8,7 +8,7 @@
   Set AUKUS_CHECKED when both bill counts are refreshed, and AUKUS_NEWS_UPDATED when the news is.
 */
 const AUKUS_CHECKED = "2026-12-23";
-const AUKUS_NEWS_UPDATED = "24 December 2026, 6 am Sydney time";
+const AUKUS_NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
 
 const AUKUS_US = [
   ["s1071", "National Defense Authorization Act for Fiscal Year 2026", "law", "2025-03-14", "2025-12-18", 0, "The yearly defence law. Section 1085, the AUKUS Improvement Act, makes it easier to pass U.S. defence items between approved users in Australia and the UK without separate U.S. consent."],

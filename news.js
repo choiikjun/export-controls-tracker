@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "24 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
@@ -20,9 +20,9 @@ const NEWS = [
   },
   {
     title: "China weighs wider rare earth export limits, or a full ban",
-    sum: "The step would answer the U.S. chip bill, according to two people familiar with the matter. No decision has been announced.",
-    source: "Reuters, via CTV News", date: "2026-12-23", place: ["China", "United States"], ind: ["Natural resources", "Semiconductor"],
-    url: "https://www.ctvnews.ca/sci-tech/article/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-reuters-exclusive/"
+    sum: "The step would answer the U.S. chip bill, two people familiar with the matter say. It could also reach foreign-made chipmaking tools that contain Chinese rare earths. It is not clear whether Beijing has decided.",
+    source: "Reuters, via Taipei Times", date: "2026-12-24", place: ["China", "United States"], ind: ["Natural resources", "Semiconductor"],
+    url: "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
   },
   {
     title: "EU and Netherlands object to U.S. chipmaking tool limits",
