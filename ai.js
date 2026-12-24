@@ -7,7 +7,7 @@
     AI_NEWS      news about AI in general, newest first, in our own words
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
-const AI_BILLS_CHECKED = "2026-12-23";
+const AI_BILLS_CHECKED = "2026-12-24";
 const AI_NEWS_UPDATED = "24 December 2026, 3 pm Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
