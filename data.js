@@ -23,7 +23,7 @@
     links   [label, address] pairs. The first one is the main official source.
   Set CHECKED to the day you last checked the sources.
 */
-const CHECKED = "2026-12-25";
+const CHECKED = "2026-12-26";
 
 const INDUSTRIES = {
   aero: "Aerospace and defence",

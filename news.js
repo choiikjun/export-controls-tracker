@@ -9,20 +9,20 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "25 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "26 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
-    title: "Trump says he will sign the chip export bill, and China warns of a response",
-    sum: "The bill tightens limits on advanced chips and chipmaking tools and requires chip tracking. China's embassy called for it to be halted and promised countermeasures. No signing time has been given.",
-    source: "Reuters, via Arab News", date: "2026-12-24", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
-    url: "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
+    title: "China vows to retaliate as Trump prepares to sign the chip bill",
+    sum: "China's commerce ministry says it will take countermeasures and blames the U.S. for any supply disruption. The bill tightens limits on AI chips and chipmaking tools. Trump says some details are his to decide.",
+    source: "AFP, via Arab News", date: "2026-12-25", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
+    url: "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780"
   },
   {
     title: "U.S. and China extend their trade truce to 10 July 2027",
-    sum: "The truce had been due to end on 10 January. It keeps tariffs low and eases some export limits, including on Chinese rare earths. A U.S. official separately told Reuters that it does not cover export controls.",
-    source: "Associated Press, via ABC News (U.S.)", date: "2026-12-23", place: ["United States", "China"], ind: ["Natural resources", "Semiconductor"],
-    url: "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+    sum: "China has confirmed the deal, which should keep rare earths moving and delay the U.S. rule on affiliates of listed companies. Both sides still have to publish the rules that put it into effect.",
+    source: "Asia Times", date: "2026-12-25", place: ["United States", "China"], ind: ["Natural resources", "Semiconductor"],
+    url: "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
   },
   {
     title: "China weighs wider rare earth export limits, or a full ban",

@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-24";
-const AI_NEWS_UPDATED = "25 December 2026, 3 pm Sydney time";
+const AI_NEWS_UPDATED = "26 December 2026, 6 am Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -39,10 +39,10 @@ const AI_LATEST = [
 ];
 
 const AI_NEWS = [
+  { d: "2026-12-25", place: "China", title: "China's first national AI law goes to lawmakers on 28 December, though no draft has been published", source: "Tech Times", url: "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm" },
   { d: "2026-12-24", place: "United States", title: "Draft bill from both parties would require safety tests and 72-hour incident reports for the most advanced AI", source: "Covington", url: "https://www.globalpolicywatch.com/2026/12/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" },
   { d: "2026-12-23", place: "United States", title: "Congress breaks for the holidays without a law on the safety of the most advanced AI", source: "Los Angeles Times, via The Spokesman-Review", url: "https://spokesman.com/stories/2026/dec/23/fears-of-out-of-control-ai-mount-as-lawmakers-head" },
   { d: "2026-12-23", place: "Illinois", title: "Illinois AI safety law starts on 1 January, with outside audits and 72-hour incident reports", source: "Capitol News Illinois, via NPR Illinois", url: "https://www.nprillinois.org/illinois/2026-12-23/ai-regulations-consumer-measures-among-new-2027-laws" },
   { d: "2026-12-23", place: "United States", title: "Members of both parties propose identity checks for people who share or download foreign AI models", source: "Blaze Media", url: "https://www.theblaze.com/tech/local-ai-regulation-bills" },
-  { d: "2026-12-23", place: "Australia", title: "A year of rogue AI agents ends with a call for humans to stay in charge", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736" },
-  { d: "2026-12-22", place: "New York", title: "New York will make AI developers describe their training data and label AI-made images", source: "Olean Times Herald", url: "https://www.oleantimesherald.com/2026/12/22/hochul-signs-ai-bill-vetoes-surveillance-pricing-ban/" }
+  { d: "2026-12-23", place: "Australia", title: "A year of rogue AI agents ends with a call for humans to stay in charge", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-23/artificial-intelligence-2026-year-in-review/107526736" }
 ];
