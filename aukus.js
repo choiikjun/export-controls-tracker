@@ -8,7 +8,7 @@
   Set AUKUS_CHECKED when both bill counts are refreshed, and AUKUS_NEWS_UPDATED when the news is.
 */
 const AUKUS_CHECKED = "2026-12-24";
-const AUKUS_NEWS_UPDATED = "25 December 2026, 6 am Sydney time";
+const AUKUS_NEWS_UPDATED = "25 December 2026, 3 pm Sydney time";
 
 const AUKUS_US = [
   ["s1071", "National Defense Authorization Act for Fiscal Year 2026", "law", "2025-03-14", "2025-12-18", 0, "The yearly defence law. Section 1085, the AUKUS Improvement Act, makes it easier to pass U.S. defence items between approved users in Australia and the UK without separate U.S. consent."],
@@ -61,10 +61,10 @@ const AUKUS_LATEST = [
 ];
 
 const AUKUS_NEWS = [
+  { d: "2026-12-24", place: "United States and Australia", title: "Analysis: U.S. submarine delays put planned sales to Australia at risk as China and Russia build more", source: "Asia Times", url: "https://asiatimes.com/2026/12/us-submarine-delays-colliding-with-china-russia-fleet-surges" },
   { d: "2026-12-23", place: "Australia", title: "New naval shipbuilding plan confirms Osborne will build Australia's nuclear-powered submarines", source: "Defence Ministers", url: "https://www.minister.defence.gov.au/media-releases/2026-12-23/delivering-australias-maritime-future-through-continuous-naval-shipbuilding-sustainment" },
   { d: "2026-12-22", place: "United States and Australia", title: "U.S. auditors say Virginia class submarines are about three years late, adding to doubts about Australia's boats", source: "The Nightly", url: "https://thenightly.com.au/politics/us-government-report-warns-aukus-submarine-program-delays-will-worsen-c-23330577" },
   { d: "2026-12-22", place: "United States and Australia", title: "More than 230 Australians train at Pearl Harbor to maintain nuclear submarines from 2027", source: "The Defense Post", url: "https://thedefensepost.com/2026/12/22/us-navy-australian-nuclear-submarines/" },
   { d: "2026-12-22", place: "South Korea", title: "Korea could contribute to Australia's submarine effort, Australian ambassador says", source: "The Korea Times", url: "https://www.koreatimes.co.kr/southkorea/defense/20261222/korea-could-contribute-to-australias-aukus-submarine-effort-envoy-says" },
-  { d: "2026-12-21", place: "Australia", title: "A critical look back at the year in AUKUS, from second-hand submarines to calls to scrap the deal", source: "Crikey", url: "https://www.crikey.com.au/2026/12/21/aukus-nuclear-submarine-pact-2026/" },
-  { d: "2026-12-14", place: "United Kingdom", title: "Rolls-Royce wins a £600 million contract to expand its Derby site for UK and Australian submarine reactors", source: "UK Defence Journal", url: "https://ukdefencejournal.org.uk/rolls-royce-wins-six-hundred-million-derby-reactor-contract/" }
+  { d: "2026-12-21", place: "Australia", title: "A critical look back at the year in AUKUS, from second-hand submarines to calls to scrap the deal", source: "Crikey", url: "https://www.crikey.com.au/2026/12/21/aukus-nuclear-submarine-pact-2026/" }
 ];

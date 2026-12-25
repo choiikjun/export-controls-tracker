@@ -9,14 +9,14 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "25 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "25 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
-    title: "Trump says he will sign the chip export bill",
-    sum: "He told NBC News it could cause problems but he will sign it anyway. It would tighten access to advanced U.S. chips, require chip tracking and press the Netherlands and Japan to limit tool exports to China.",
-    source: "Reuters, via Yahoo News", date: "2026-12-24", place: ["United States", "China", "Netherlands", "Japan"], ind: ["Semiconductor", "IT"],
-    url: "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+    title: "Trump says he will sign the chip export bill, and China warns of a response",
+    sum: "The bill tightens limits on advanced chips and chipmaking tools and requires chip tracking. China's embassy called for it to be halted and promised countermeasures. No signing time has been given.",
+    source: "Reuters, via Arab News", date: "2026-12-24", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
+    url: "https://www.arabnews.com/world/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-warns-of-countermeasures-3017718"
   },
   {
     title: "U.S. and China extend their trade truce to 10 July 2027",
@@ -31,10 +31,10 @@ const NEWS = [
     url: "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
   },
   {
-    title: "EU and Netherlands object to U.S. chipmaking tool limits",
-    sum: "EU leaders say the measures go against members' right to set their own export controls. Dutch company ASML says they could weaken its servicing work in China.",
-    source: "Associated Press, via News4JAX", date: "2026-12-22", place: ["European Union", "Netherlands", "United States"], ind: ["Semiconductor"],
-    url: "https://www.news4jax.com/business/2026/12/22/european-union-and-the-netherlands-push-back-on-new-us-chip-restrictions-in-latest-trade-dispute/"
+    title: "China fines two Japanese-owned firms $77 million over gallium exports",
+    sum: "Units of Shin-Etsu and Santoku shipped gallium without licences, China's commerce ministry says. It is reported to be the largest penalty disclosed under China's 2020 Export Control Law.",
+    source: "IntelliNews", date: "2026-12-25", place: ["China", "Japan"], ind: ["Natural resources", "Semiconductor"],
+    url: "https://www.intellinews.com/china-hits-japanese-owned-firms-with-77mn-fines-over-unlicensed-gallium-exports/"
   },
   {
     title: "EU's 22nd Russia sanctions package widens export bans",
