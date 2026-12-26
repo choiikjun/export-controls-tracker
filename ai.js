@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-24";
-const AI_NEWS_UPDATED = "26 December 2026, 6 am Sydney time";
+const AI_NEWS_UPDATED = "26 December 2026, 3 pm Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],

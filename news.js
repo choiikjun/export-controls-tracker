@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "26 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "26 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
@@ -37,9 +37,9 @@ const NEWS = [
     url: "https://www.intellinews.com/china-hits-japanese-owned-firms-with-77mn-fines-over-unlicensed-gallium-exports/"
   },
   {
-    title: "EU's 22nd Russia sanctions package widens export bans",
-    sum: "Adopted on 17 December, it adds drone parts, heat-resistant aerospace materials and nickel alloys to the banned exports. Another 19 entities face tighter limits on dual-use goods.",
-    source: "Covington", date: "2026-12-22", place: ["European Union", "Russia"], ind: ["Aerospace", "Defence", "Natural resources"],
-    url: "https://www.cov.com/en/news-and-insights/insights/2026/12/eu-adopts-22nd-russia-sanctions-package-and-related-belarus-sanctions"
+    title: "U.S. chip bill would also raise the stakes for every exporter",
+    sum: "The government would get 10 years to bring export control cases. Maximum civil fines would rise to $1.2 million or four times the deal's value, and more officers would check end users abroad.",
+    source: "Greenberg Traurig", date: "2026-12-23", place: ["United States"], ind: ["Aerospace", "Defence", "Semiconductor", "IT", "Pharmaceutical", "Natural resources"],
+    url: "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters"
   }
 ];
