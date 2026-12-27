@@ -9,14 +9,14 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "26 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "28 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
-    title: "China vows to retaliate as Trump prepares to sign the chip bill",
-    sum: "China's commerce ministry says it will take countermeasures and blames the U.S. for any supply disruption. The bill tightens limits on AI chips and chipmaking tools. Trump says some details are his to decide.",
-    source: "AFP, via Arab News", date: "2026-12-25", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
-    url: "https://www.arabnews.com/world/china-vows-to-retaliate-against-us-chip-export-controls-3017780"
+    title: "China warns of supply chain chaos if Trump signs the chip bill",
+    sum: "Its commerce ministry promises countermeasures, and rare earths are the likely flashpoint. Trump has said he will sign the bill, but had not done so by Christmas evening. He has until 1 January.",
+    source: "Axios", date: "2026-12-25", place: ["China", "United States"], ind: ["Semiconductor", "IT", "Natural resources"],
+    url: "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
   },
   {
     title: "U.S. and China extend their trade truce to 10 July 2027",
