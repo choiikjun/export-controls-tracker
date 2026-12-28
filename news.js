@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "28 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "29 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
@@ -19,10 +19,10 @@ const NEWS = [
     url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
   },
   {
-    title: "China promises countermeasures if the U.S. chip bill becomes law",
-    sum: "Its commerce ministry warned of chaos in supply chains, before Trump said he would not sign. Rare earths are the likely flashpoint, and China is reported to be considering an export ban.",
-    source: "Axios", date: "2026-12-25", place: ["China", "United States"], ind: ["Semiconductor", "IT", "Natural resources"],
-    url: "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+    title: "Asian chip stocks fall as the U.S. chip bill heads into law",
+    sum: "China's SMIC lost 5.6% and Samsung 2.7% on Monday. China has warned of countermeasures if the bill takes effect, and is reported to be considering wider limits on rare earth exports.",
+    source: "Fortune", date: "2026-12-28", place: ["China", "South Korea", "United States"], ind: ["Semiconductor", "Natural resources"],
+    url: "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
   },
   {
     title: "U.S. and China extend their trade truce to 10 July 2027",
