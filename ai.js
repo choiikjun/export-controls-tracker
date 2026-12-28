@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-24";
-const AI_NEWS_UPDATED = "28 December 2026, 6 am Sydney time";
+const AI_NEWS_UPDATED = "28 December 2026, 3 pm Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -26,7 +26,7 @@ const AI_COUNT_NOTE = {
 };
 
 const AI_LATEST = [
-  { d: "2026-12-21", j: "US", text: "Congress passed the Export Controls Modernization Act, which covers AI chips. The President says he will sign it.", go: "us-s6088" },
+  { d: "2026-12-21", j: "US", text: "Congress passed the Export Controls Modernization Act, which covers AI chips. The President says he will let it become law unsigned.", go: "us-s6088" },
   { d: "2026-12-17", j: "US", text: "NIST asked how deepfakes can be detected reliably enough for court. Comments close 16 February 2027.", go: "us-deepfake" },
   { d: "2026-12-14", j: "US", text: "The House passed the CREATE AI Act, for shared research computing, and the LIFT AI Act, for AI literacy in schools.", go: "us-hr2385" },
   { d: "2026-12-11", j: "AU", text: "The Prime Minister said AI standards will be legislated in 2027 and that humans must stay in control of AI.", go: "au-ai-frontier" },
@@ -39,8 +39,8 @@ const AI_LATEST = [
 ];
 
 const AI_NEWS = [
+  { d: "2026-12-28", place: "China", title: "Lawmakers start reviewing China's first national AI law, a draft of 81 articles with special rules for critical AI", source: "PANews, citing Xinhua", url: "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814" },
   { d: "2026-12-27", place: "United States", title: "Californians in Congress plan to lead a push for federal AI safety rules in January", source: "Los Angeles Times, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/washington-failed-ai-safety-californians-110000358.html" },
-  { d: "2026-12-25", place: "China", title: "China's first national AI law goes to lawmakers on 28 December, though no draft has been published", source: "Tech Times", url: "https://www.techtimes.com/articles/332996/20261225/china-ai-law-heads-lawmakers-generative-ai-penalties-still-lean-other-statutes.htm" },
   { d: "2026-12-24", place: "United States", title: "Draft bill from both parties would require safety tests and 72-hour incident reports for the most advanced AI", source: "Covington", url: "https://www.globalpolicywatch.com/2026/12/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" },
   { d: "2026-12-23", place: "Illinois", title: "Illinois AI safety law starts on 1 January, with outside audits and 72-hour incident reports", source: "Capitol News Illinois, via NPR Illinois", url: "https://www.nprillinois.org/illinois/2026-12-23/ai-regulations-consumer-measures-among-new-2027-laws" },
   { d: "2026-12-23", place: "United States", title: "Members of both parties propose identity checks for people who share or download foreign AI models", source: "Blaze Media", url: "https://www.theblaze.com/tech/local-ai-regulation-bills" },

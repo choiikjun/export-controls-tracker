@@ -9,12 +9,18 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "28 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "28 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
-    title: "China warns of supply chain chaos if Trump signs the chip bill",
-    sum: "Its commerce ministry promises countermeasures, and rare earths are the likely flashpoint. Trump has said he will sign the bill, but had not done so by Christmas evening. He has until 1 January.",
+    title: "Trump will not sign the chip bill, but will let it become law",
+    sum: "It is due to become law without his signature on 1 January. He calls it misguided, and says it has cost U.S. farmers planned sales to China. It would bar sales of Nvidia's Blackwell chips to China.",
+    source: "AP, via Business Standard", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
+    url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
+  },
+  {
+    title: "China promises countermeasures if the U.S. chip bill becomes law",
+    sum: "Its commerce ministry warned of chaos in supply chains, before Trump said he would not sign. Rare earths are the likely flashpoint, and China is reported to be considering an export ban.",
     source: "Axios", date: "2026-12-25", place: ["China", "United States"], ind: ["Semiconductor", "IT", "Natural resources"],
     url: "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
   },
@@ -23,12 +29,6 @@ const NEWS = [
     sum: "China has confirmed the deal, which should keep rare earths moving and delay the U.S. rule on affiliates of listed companies. Both sides still have to publish the rules that put it into effect.",
     source: "Asia Times", date: "2026-12-25", place: ["United States", "China"], ind: ["Natural resources", "Semiconductor"],
     url: "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
-  },
-  {
-    title: "China weighs wider rare earth export limits, or a full ban",
-    sum: "The step would answer the U.S. chip bill, two people familiar with the matter say. It could also reach foreign-made chipmaking tools that contain Chinese rare earths. It is not clear whether Beijing has decided.",
-    source: "Reuters, via Taipei Times", date: "2026-12-24", place: ["China", "United States"], ind: ["Natural resources", "Semiconductor"],
-    url: "https://www.taipeitimes.com/News/biz/archives/2026/12/24/2003869994"
   },
   {
     title: "China fines two Japanese-owned firms $77 million over gallium exports",
