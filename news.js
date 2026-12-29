@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "29 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "30 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
@@ -17,6 +17,12 @@ const NEWS = [
     sum: "It is due to become law without his signature on 1 January. He calls it misguided, and says it has cost U.S. farmers planned sales to China. It would bar sales of Nvidia's Blackwell chips to China.",
     source: "AP, via Business Standard", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
     url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
+  },
+  {
+    title: "Pentagon takes memory chip maker CXMT off its Chinese military company list",
+    sum: "It cites an August court ruling that another company was not given a chance to contest its listing. The report says the list has few immediate legal effects.",
+    source: "Bloomberg, via Yahoo Finance", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "Defence"],
+    url: "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html"
   },
   {
     title: "China vows to answer the U.S. chip bill, but may keep the trade truce",
@@ -35,11 +41,5 @@ const NEWS = [
     sum: "China has confirmed the deal, which should keep rare earths moving and delay the U.S. rule on affiliates of listed companies. Both sides still have to publish the rules that put it into effect.",
     source: "Asia Times", date: "2026-12-25", place: ["United States", "China"], ind: ["Natural resources", "Semiconductor"],
     url: "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
-  },
-  {
-    title: "China fines two Japanese-owned firms $77 million over gallium exports",
-    sum: "Units of Shin-Etsu and Santoku shipped gallium without licences, China's commerce ministry says. It is reported to be the largest penalty disclosed under China's 2020 Export Control Law.",
-    source: "IntelliNews", date: "2026-12-25", place: ["China", "Japan"], ind: ["Natural resources", "Semiconductor"],
-    url: "https://www.intellinews.com/china-hits-japanese-owned-firms-with-77mn-fines-over-unlicensed-gallium-exports/"
   }
 ];

@@ -18,7 +18,7 @@ const AI_BILLS_US = { congress: "119", scanned: 18158, latest: "2026-12-21", row
   ["s5995", "To develop, validate, and maintain a Federal artificial intelligence risk assessment and safety framework for artificial intelligence applications ...", "intro", "2026-12-16", "2026-12-16", 0],
   ["s5981", "To require the Secretary of Homeland Security to partner with artificial intelligence cybersecurity defense providers, to reauthorize the State and ...", "intro", "2026-12-16", "2026-12-16", 0],
   ["hr11497", "Federal AI Regulator Act", "intro", "2026-12-16", "2026-12-16", 0],
-  ["hr11487", "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the ...", "intro", "2026-12-16", "2026-12-16", 0],
+  ["hr11487", "SAFE GRID Act", "intro", "2026-12-16", "2026-12-16", 0],
   ["hr11476", "TIDE Act", "intro", "2026-12-16", "2026-12-16", 0],
   ["hr11474", "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency", "intro", "2026-12-16", "2026-12-16", 1],
   ["s5962", "Tax AI Data Centers Act", "intro", "2026-12-15", "2026-12-15", 0],
