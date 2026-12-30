@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "30 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "31 December 2026, 6 am Sydney time";
 
 const NEWS = [
   {
@@ -19,16 +19,16 @@ const NEWS = [
     url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
   },
   {
-    title: "Pentagon takes memory chip maker CXMT off its Chinese military company list",
-    sum: "It cites an August court ruling that another company was not given a chance to contest its listing. The report says the list has few immediate legal effects.",
-    source: "Bloomberg, via Yahoo Finance", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "Defence"],
-    url: "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html"
+    title: "China is expected to start small in answering the U.S. chip bill",
+    sum: "Researchers and advisers close to the Chinese government say Beijing will hold its stronger measures in reserve. The U.S. rules arrive in stages, which leaves it room to adjust.",
+    source: "Quartz, citing Bloomberg", date: "2026-12-30", place: ["China", "United States"], ind: ["Semiconductor", "Natural resources"],
+    url: "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
   },
   {
-    title: "China vows to answer the U.S. chip bill, but may keep the trade truce",
-    sum: "Its foreign ministry promises countermeasures if the bill takes effect. Analysts say limits on indium phosphide, used in optical links for AI data centres, could be one, because the truce does not cover it.",
-    source: "Asia Times", date: "2026-12-28", place: ["China", "United States"], ind: ["Semiconductor", "IT", "Natural resources"],
-    url: "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
+    title: "Indonesia says it does not re-export Nvidia chips",
+    sum: "The U.S. is concerned that chips could be passed on through Indonesia. An Indonesian unit of cloud firm Megaspeed joined a U.S. trade blacklist earlier in December.",
+    source: "Reuters, via Yahoo Finance", date: "2026-12-30", place: ["Indonesia", "United States"], ind: ["Semiconductor", "IT"],
+    url: "https://finance.yahoo.com/technology/articles/indonesia-says-does-not-export-083339861.html"
   },
   {
     title: "U.S. chip bill would also reach suppliers in the Netherlands, Japan and South Korea",
@@ -37,9 +37,9 @@ const NEWS = [
     url: "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
   },
   {
-    title: "U.S. and China extend their trade truce to 10 July 2027",
-    sum: "China has confirmed the deal, which should keep rare earths moving and delay the U.S. rule on affiliates of listed companies. Both sides still have to publish the rules that put it into effect.",
-    source: "Asia Times", date: "2026-12-25", place: ["United States", "China"], ind: ["Natural resources", "Semiconductor"],
-    url: "https://asiatimes.com/2026/12/us-china-trade-truce-extension-dispels-fears-of-rare-earth-ban/"
+    title: "Pentagon takes memory chip maker CXMT off its Chinese military company list",
+    sum: "It cites an August court ruling that another company was not given a chance to contest its listing. The report says the list has few immediate legal effects.",
+    source: "Bloomberg, via Yahoo Finance", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "Defence"],
+    url: "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html"
   }
 ];

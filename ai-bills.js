@@ -1,6 +1,6 @@
 /* Written by ai_bills.py from the official GovInfo bill status files. Do not edit by hand.
    Each row: bill, title, how far it has got, date introduced, last action, 1 if it has sponsors from both parties. */
-const AI_BILLS_US = { congress: "119", scanned: 18158, latest: "2026-12-21", rows: [
+const AI_BILLS_US = { congress: "119", scanned: 18159, latest: "2026-12-21", rows: [
   ["hr8747", "K–12 AI Literacy and Readiness Act of 2026", "cmte", "2026-05-12", "2026-12-21", 0],
   ["hr11607", "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested", "intro", "2026-12-21", "2026-12-21", 0],
   ["hr11604", "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action ...", "intro", "2026-12-21", "2026-12-21", 0],

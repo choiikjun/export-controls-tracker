@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2026-12-30";
-const AI_NEWS_UPDATED = "30 December 2026, 3 pm Sydney time";
+const AI_NEWS_UPDATED = "31 December 2026, 6 am Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -39,10 +39,10 @@ const AI_LATEST = [
 ];
 
 const AI_NEWS = [
+  { d: "2026-12-30", place: "United States", title: "Chatbot companions must tell people they are talking to a machine in six states from 1 January", source: "Global Dating Insights", url: "https://globaldatinginsights.com/news/ai-companion-chatbot-laws-6-states-january-2027" },
   { d: "2026-12-29", place: "California", title: "Campaign spends over $1 million urging California to pass two bills on safety checks for powerful AI", source: "When In Your State", url: "https://wheninyourstate.com/california/california-faces-renewed-pressure-for-stricter-ai-laws-as-1-million-campaign-targets-technology-safety-rules/" },
   { d: "2026-12-28", place: "China", title: "Lawmakers start reviewing China's first national AI law, a draft of 81 articles with special rules for critical AI", source: "PANews, citing Xinhua", url: "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814" },
+  { d: "2026-12-28", place: "United States", title: "New state AI laws start on 1 January: safety plans in Illinois and New York, notices in Colorado, a chatbot toy ban in California", source: "AP, via The Business Journal", url: "https://thebusinessjournal.com/california-new-laws-2027/" },
   { d: "2026-12-27", place: "United States", title: "Californians in Congress plan to lead a push for federal AI safety rules in January", source: "Los Angeles Times, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/washington-failed-ai-safety-californians-110000358.html" },
   { d: "2026-12-25", place: "India", title: "India asks whether it needs new AI rules, with comments due by 31 January", source: "PTI, via ETV Bharat", url: "https://www.etvbharat.com/en/technology/meity-starts-consultation-on-ai-regulation-seeks-stakeholders-suggestions-by-jan-31-enn26122407713" },
-  { d: "2026-12-24", place: "United States", title: "Draft bill from both parties would require safety tests and 72-hour incident reports for the most advanced AI", source: "Covington", url: "https://www.globalpolicywatch.com/2026/12/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/" },
-  { d: "2026-12-23", place: "Illinois", title: "Illinois AI safety law starts on 1 January, with outside audits and 72-hour incident reports", source: "Capitol News Illinois, via NPR Illinois", url: "https://www.nprillinois.org/illinois/2026-12-23/ai-regulations-consumer-measures-among-new-2027-laws" },
 ];

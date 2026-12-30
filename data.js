@@ -23,7 +23,7 @@
     links   [label, address] pairs. The first one is the main official source.
   Set CHECKED to the day you last checked the sources.
 */
-const CHECKED = "2026-12-30";
+const CHECKED = "2026-12-31";
 
 const INDUSTRIES = {
   aero: "Aerospace and defence",
@@ -248,7 +248,7 @@ const ITEMS = [
     sum: "Requires licences for advanced AI chips to countries of concern and bans licences for the most powerful ones. Requires rules on remote access within 60 days, controls on key chipmaking equipment within 150 days, and chip security measures. Raises maximum civil penalties to $1.2 million or four times the transaction value, and gives the government 10 years to bring cases. The House passed it 331 to 0 on 21 December.", links: [gov("s6088enr"), ["House vote record", "https://clerk.house.gov/Votes"], cong("s", 6088)] },
   { id: "us-s1744", also: "fms", j: "US", reg: "AECA",
     sec: ["Would amend: § 3(b)(2), (d) (22 U.S.C. 2753); § 21(e)(2)(A), (h) (2761); § 36(b), (c), (d)(2)(A) (2776); § 62(c)(1) (2796a); § 63(a)(2) (2796b)"],
-    t: ["bill"], title: "PORCUPINE Act", ref: "S. 1744", by: "119th Congress", date: "2026-12-18", stage: 4, status: "Passed both chambers, presented to the President", ind: ["aero"],
+    t: ["bill"], title: "PORCUPINE Act", ref: "S. 1744", by: "119th Congress", date: "2026-12-18", stage: 4, status: "Passed both chambers, presented to the President", ind: ["aero"], note: "Presented to the President on 18 December. He has 10 days to act, not counting Sundays, so until 30 December 2026",
     sum: "Gives Taiwan the shorter certification and reporting periods for arms transfers that close allies have, and requires a study of faster licensing for allies sending military equipment to Taiwan.", links: [gov("s1744enr"), cong("s", 1744)] },
   { id: "us-hr1316", j: "US", reg: "ECRA",
     sec: ["Added: § 1756(e) (50 U.S.C. 4815)"],
