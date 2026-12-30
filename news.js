@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "30 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "30 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
@@ -31,10 +31,10 @@ const NEWS = [
     url: "https://asiatimes.com/2026/12/china-eyes-payback-for-us-chip-bill-without-breaking-trade-truce/"
   },
   {
-    title: "Asian chip stocks fall as the U.S. chip bill heads into law",
-    sum: "China's SMIC lost 5.6% and Samsung 2.7% on Monday. China has warned of countermeasures if the bill takes effect, and is reported to be considering wider limits on rare earth exports.",
-    source: "Fortune", date: "2026-12-28", place: ["China", "South Korea", "United States"], ind: ["Semiconductor", "Natural resources"],
-    url: "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/"
+    title: "U.S. chip bill would also reach suppliers in the Netherlands, Japan and South Korea",
+    sum: "Allies would get 150 days to match the new limits. Dutch maker ASML could have to stop selling or servicing some older machines in China, and Japan's Tokyo Electron could lose sales.",
+    source: "AP, via PBS News", date: "2026-12-28", place: ["United States", "Netherlands", "Japan", "South Korea"], ind: ["Semiconductor"],
+    url: "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
   },
   {
     title: "U.S. and China extend their trade truce to 10 July 2027",

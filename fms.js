@@ -9,8 +9,8 @@
     FMS_NEWS    news about U.S. arms sales, newest first, in our own words
   Set FMS_CHECKED when the bills and sales are refreshed, and FMS_NEWS_UPDATED when the news is.
 */
-const FMS_CHECKED = "2026-12-24";
-const FMS_NEWS_UPDATED = "30 December 2026, 6 am Sydney time";
+const FMS_CHECKED = "2026-12-30";
+const FMS_NEWS_UPDATED = "30 December 2026, 3 pm Sydney time";
 
 const FMS_BILLS = [
   ["s1744", "PORCUPINE Act (Senate)", "both", "2025-05-13", "2026-12-18", 1, "Aims to get U.S. arms to Taiwan sooner. Taiwan would join the close allies whose sales get a shorter, 15-day review in Congress and higher notice thresholds. It awaits the President."],
