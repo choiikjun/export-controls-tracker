@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "31 December 2026, 6 am Sydney time";
+const NEWS_UPDATED = "31 December 2026, 3 pm Sydney time";
 
 const NEWS = [
   {
@@ -17,6 +17,12 @@ const NEWS = [
     sum: "It is due to become law without his signature on 1 January. He calls it misguided, and says it has cost U.S. farmers planned sales to China. It would bar sales of Nvidia's Blackwell chips to China.",
     source: "AP, via Business Standard", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
     url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
+  },
+  {
+    title: "Trump signs law to speed up arms sales to Taiwan",
+    sum: "Congress now has 15 days instead of 30 to review qualifying sales. The State Department must also assess a faster way for allies, including Australia and Japan, to pass U.S. equipment to Taiwan.",
+    source: "Focus Taiwan", date: "2026-12-31", place: ["United States", "Taiwan"], ind: ["Defence", "Aerospace"],
+    url: "https://focustaiwan.tw/politics/202612310005"
   },
   {
     title: "China is expected to start small in answering the U.S. chip bill",
@@ -35,11 +41,5 @@ const NEWS = [
     sum: "Allies would get 150 days to match the new limits. Dutch maker ASML could have to stop selling or servicing some older machines in China, and Japan's Tokyo Electron could lose sales.",
     source: "AP, via PBS News", date: "2026-12-28", place: ["United States", "Netherlands", "Japan", "South Korea"], ind: ["Semiconductor"],
     url: "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
-  },
-  {
-    title: "Pentagon takes memory chip maker CXMT off its Chinese military company list",
-    sum: "It cites an August court ruling that another company was not given a chance to contest its listing. The report says the list has few immediate legal effects.",
-    source: "Bloomberg, via Yahoo Finance", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "Defence"],
-    url: "https://finance.yahoo.com/technology/ai/articles/us-removes-chinese-memory-linchpin-002331258.html"
   }
 ];

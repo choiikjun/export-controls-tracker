@@ -10,10 +10,10 @@
   Set FMS_CHECKED when the bills and sales are refreshed, and FMS_NEWS_UPDATED when the news is.
 */
 const FMS_CHECKED = "2026-12-30";
-const FMS_NEWS_UPDATED = "31 December 2026, 6 am Sydney time";
+const FMS_NEWS_UPDATED = "31 December 2026, 3 pm Sydney time";
 
 const FMS_BILLS = [
-  ["s1744", "PORCUPINE Act (Senate)", "both", "2025-05-13", "2026-12-18", 1, "Aims to get U.S. arms to Taiwan sooner. Taiwan would join the close allies whose sales get a shorter, 15-day review in Congress and higher notice thresholds. It awaits the President."],
+  ["s1744", "PORCUPINE Act (Senate)", "law", "2025-05-13", "2026-12-30", 1, "Aims to get U.S. arms to Taiwan sooner. Taiwan would join the close allies whose sales get a shorter, 15-day review in Congress and higher notice thresholds. The President signed it on 30 December."],
   ["hr8665", "Allied Defense Sales Act", "one", "2026-05-04", "2026-06-09", 1, "Aims to have groups of allies buy U.S. defence equipment together. The State Department would write a strategy and report to Congress."],
   ["hr4216", "Made-in-America Defense Act", "one", "2025-06-27", "2025-09-03", 0, "Aims to let buyers get more items directly from companies. It requires regular reviews of the list of items sold only government to government. A version became law in section 1213 of the 2026 defence law."],
   ["hr3613", "Streamlining Foreign Military Sales Act of 2025", "cmte", "2025-05-23", "2025-07-22", 1, "Aims to speed up sales. It would roughly double the dollar values at which Congress must be told, for example from $14 million to $30 million for major equipment."],
@@ -81,8 +81,8 @@ const FMS_NOTE = {
 };
 
 const FMS_LATEST = [
+  { d: "2026-12-30", text: "The President signed the PORCUPINE Act, which speeds up arms sales to Taiwan.", go: "us-s1744" },
   { d: "2026-12-21", text: "The State Department posted four possible sales: missile warning satellites for Saudi Arabia ($12 billion), two for Canada and one for the UK.", url: "https://www.state.gov/policy-issues/foreign-military-sales" },
-  { d: "2026-12-18", text: "The PORCUPINE Act, which would speed up arms sales to Taiwan, went to the President after passing both chambers.", go: "us-s1744" },
   { d: "2026-12-03", text: "Agencies can now ask vendors for prices before a sale is final, to award contracts sooner.", go: "us-samm-26-93" },
   { d: "2026-11-30", text: "New wording on full cost recovery clarifies which support costs buyers can be charged.", go: "us-samm-26-64" },
   { d: "2026-10-30", text: "A possible $2.1 billion sale of Patriot PAC-3 missiles to Ukraine was sent to Congress.", url: "https://www.state.gov/releases/bureau-of-political-military-affairs/2026/10/ukraine-patriot-advanced-capability-3-pac-3-missiles/" },
@@ -94,10 +94,10 @@ const FMS_LATEST = [
 ];
 
 const FMS_NEWS = [
+  { d: "2026-12-31", place: "Taiwan", title: "A $14 billion arms package for Taiwan stays on hold, and the new law does not force its release", source: "IntelliNews, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/pentagon-says-china-aims-win-022110605.html" },
   { d: "2026-12-27", place: "Israel", title: "Future of yearly U.S. military aid to Israel is in doubt, as Trump has not committed to its last two years", source: "The Hill, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/future-us-military-assistance-israel-170000758.html" },
   { d: "2026-12-22", place: "Saudi Arabia", title: "U.S. approves a possible $12 billion missile warning satellite sale as Houthi attacks test Saudi defences", source: "Al Jazeera", url: "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia" },
   { d: "2026-12-22", place: "Taiwan", title: "Congress shortens its review of arms sales to Taiwan, but a $14 billion package stays on hold", source: "IntelliNews, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/us-congress-gives-taiwan-15-005127777.html" },
   { d: "2026-12-20", place: "Israel", title: "Senior Democrats condemn a nearly $7 billion arms package for Israel sent to Congress over their objections", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944" },
   { d: "2026-12-18", place: "Taiwan", title: "Analysis: the PORCUPINE Act may do little for Taiwan's arms backlog, because factories cause most delays", source: "Taiwan Security Monitor", url: "https://tsm.schar.gmu.edu/the-porcupine-act-what-does-it-mean-for-taiwan/" },
-  { d: "2026-12-15", place: "United States", title: "U.S. Army says it now prepares a foreign sales offer in about 60 days, down from six months or more", source: "Defense One", url: "https://www.defenseone.com/business/2026/12/army-cuts-red-tape-speed-international-arms-deals/417815/" },
 ];
