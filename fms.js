@@ -10,7 +10,7 @@
   Set FMS_CHECKED when the bills and sales are refreshed, and FMS_NEWS_UPDATED when the news is.
 */
 const FMS_CHECKED = "2026-12-30";
-const FMS_NEWS_UPDATED = "31 December 2026, 3 pm Sydney time";
+const FMS_NEWS_UPDATED = "1 January 2027, 6 am Sydney time";
 
 const FMS_BILLS = [
   ["s1744", "PORCUPINE Act (Senate)", "law", "2025-05-13", "2026-12-30", 1, "Aims to get U.S. arms to Taiwan sooner. Taiwan would join the close allies whose sales get a shorter, 15-day review in Congress and higher notice thresholds. The President signed it on 30 December."],
@@ -94,10 +94,10 @@ const FMS_LATEST = [
 ];
 
 const FMS_NEWS = [
+  { d: "2026-12-31", place: "South Korea and Taiwan", title: "New U.S. law could make it easier for Korea to pass U.S. arms to Taiwan, but Seoul would still decide", source: "Korea JoongAng Daily", url: "https://www.koreajoongangdaily.com/korea/trump-signs-law-to-ease-transfers-of-us-arms-from-korea-other-allies-to-taiwan/13048857" },
   { d: "2026-12-31", place: "Taiwan", title: "A $14 billion arms package for Taiwan stays on hold, and the new law does not force its release", source: "IntelliNews, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/pentagon-says-china-aims-win-022110605.html" },
   { d: "2026-12-27", place: "Israel", title: "Future of yearly U.S. military aid to Israel is in doubt, as Trump has not committed to its last two years", source: "The Hill, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/future-us-military-assistance-israel-170000758.html" },
   { d: "2026-12-22", place: "Saudi Arabia", title: "U.S. approves a possible $12 billion missile warning satellite sale as Houthi attacks test Saudi defences", source: "Al Jazeera", url: "https://aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia" },
   { d: "2026-12-22", place: "Taiwan", title: "Congress shortens its review of arms sales to Taiwan, but a $14 billion package stays on hold", source: "IntelliNews, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/us-congress-gives-taiwan-15-005127777.html" },
   { d: "2026-12-20", place: "Israel", title: "Senior Democrats condemn a nearly $7 billion arms package for Israel sent to Congress over their objections", source: "ABC News", url: "https://www.abc.net.au/news/2026-12-20/7-billion-dollar-us-weapons-sale-to-israel-condemned/107520944" },
-  { d: "2026-12-18", place: "Taiwan", title: "Analysis: the PORCUPINE Act may do little for Taiwan's arms backlog, because factories cause most delays", source: "Taiwan Security Monitor", url: "https://tsm.schar.gmu.edu/the-porcupine-act-what-does-it-mean-for-taiwan/" },
 ];

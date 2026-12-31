@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "31 December 2026, 3 pm Sydney time";
+const NEWS_UPDATED = "1 January 2027, 6 am Sydney time";
 
 const NEWS = [
   {
@@ -17,6 +17,12 @@ const NEWS = [
     sum: "It is due to become law without his signature on 1 January. He calls it misguided, and says it has cost U.S. farmers planned sales to China. It would bar sales of Nvidia's Blackwell chips to China.",
     source: "AP, via Business Standard", date: "2026-12-28", place: ["United States", "China"], ind: ["Semiconductor", "IT"],
     url: "https://www.business-standard.com/world-news/trump-says-he-won-t-sign-chips-export-bill-but-will-allow-it-to-become-law-126122800059_1.html"
+  },
+  {
+    title: "Trump bans money transfers to Somalia from or through the U.S.",
+    sum: "The order also covers U.S. citizens, residents and companies abroad. Payments related to commercial activities can continue until 3 March under a Treasury licence.",
+    source: "Al Jazeera", date: "2026-12-31", place: ["United States", "Somalia"], ind: ["All industries"],
+    url: "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us"
   },
   {
     title: "Trump signs law to speed up arms sales to Taiwan",
@@ -29,12 +35,6 @@ const NEWS = [
     sum: "Researchers and advisers close to the Chinese government say Beijing will hold its stronger measures in reserve. The U.S. rules arrive in stages, which leaves it room to adjust.",
     source: "Quartz, citing Bloomberg", date: "2026-12-30", place: ["China", "United States"], ind: ["Semiconductor", "Natural resources"],
     url: "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
-  },
-  {
-    title: "Indonesia says it does not re-export Nvidia chips",
-    sum: "The U.S. is concerned that chips could be passed on through Indonesia. An Indonesian unit of cloud firm Megaspeed joined a U.S. trade blacklist earlier in December.",
-    source: "Reuters, via Yahoo Finance", date: "2026-12-30", place: ["Indonesia", "United States"], ind: ["Semiconductor", "IT"],
-    url: "https://finance.yahoo.com/technology/articles/indonesia-says-does-not-export-083339861.html"
   },
   {
     title: "U.S. chip bill would also reach suppliers in the Netherlands, Japan and South Korea",
