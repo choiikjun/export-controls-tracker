@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "1 January 2027, 6 am Sydney time";
+const NEWS_UPDATED = "1 January 2027, 2 pm Sydney time";
 
 const NEWS = [
   {
@@ -31,10 +31,10 @@ const NEWS = [
     url: "https://focustaiwan.tw/politics/202612310005"
   },
   {
-    title: "China is expected to start small in answering the U.S. chip bill",
-    sum: "Researchers and advisers close to the Chinese government say Beijing will hold its stronger measures in reserve. The U.S. rules arrive in stages, which leaves it room to adjust.",
-    source: "Quartz, citing Bloomberg", date: "2026-12-30", place: ["China", "United States"], ind: ["Semiconductor", "Natural resources"],
-    url: "https://qz.com/china-retaliation-us-chip-curbs-advisers-123026"
+    title: "Chinese state media say U.S. chip limits will speed up self-reliance",
+    sum: "The People's Daily and the Global Times argue the new controls will push China to develop its own advanced chips, and may hurt the U.S. AI industry.",
+    source: "Seoul Economic Daily", date: "2027-01-01", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
+    url: "https://en.sedaily.com/world/2027/01/01/chinese-state-media-slam-us-chip-curbs-vow-self-reliance"
   },
   {
     title: "U.S. chip bill would also reach suppliers in the Netherlands, Japan and South Korea",
