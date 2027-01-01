@@ -272,6 +272,7 @@ const AI_SUMS = {
   "hr11563": "Aims to fund AI testing. It would authorise $400 million a year for the Center for AI Standards and Innovation from 2027.",
   "hr11580": "Aims to stop foreign adversaries from copying U.S. AI. It targets the extraction of key technical features from closed, American-owned models.*",
   "hr11604": "Aims to support workers who lose jobs to automation or AI through retraining. It would also require federal action when unemployment is high.*",
+  "hr11639": "Aims to help people affected by arrest, detention or prison with access to technology, AI skills and job training. It would also keep non-digital ways to get help with returning to the community.*",
   "hr11607": "Would make agencies tell grant applicants when they use AI, and offer a human review on request.*",
   "s5894": "Aims to protect U.S. AI developers from foreign threats such as model theft. The National Security Agency would run a three-year pilot to share threat information with selected companies.",
   "s5896": "Aims to promote open AI models made in the United States. Commerce would support their use and publish the risks of models from foreign adversaries.",

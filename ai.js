@@ -8,7 +8,7 @@
   Set AI_BILLS_CHECKED when both bill counts are refreshed, and AI_NEWS_UPDATED when the news is.
 */
 const AI_BILLS_CHECKED = "2027-01-01";
-const AI_NEWS_UPDATED = "1 January 2027, 2 pm Sydney time";
+const AI_NEWS_UPDATED = "2 January 2027, 11 am Sydney time";
 
 const AI_BILLS_AU = { parliament: "48th", scanned: 334, rows: [
   ["r7537", "AI Kill Switch and Data Centre Control Bill 2026", "intro", "2026-09-07"],
@@ -39,10 +39,10 @@ const AI_LATEST = [
 ];
 
 const AI_NEWS = [
+  { d: "2027-01-01", place: "New York", title: "New York's AI safety law starts: developers must publish safety measures and report serious incidents within 72 hours", source: "CBS New York", url: "https://cbsnews.com/newyork/news/new-york-new-laws-2027" },
   { d: "2026-12-31", place: "Colorado", title: "Colorado's rewritten AI law starts on 1 January, with human review of some automated decisions and new chatbot rules", source: "MLQ.ai", url: "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/" },
   { d: "2026-12-30", place: "United States", title: "Chatbot companions must tell people they are talking to a machine in six states from 1 January", source: "Global Dating Insights", url: "https://globaldatinginsights.com/news/ai-companion-chatbot-laws-6-states-january-2027" },
   { d: "2026-12-29", place: "California", title: "Campaign spends over $1 million urging California to pass two bills on safety checks for powerful AI", source: "When In Your State", url: "https://wheninyourstate.com/california/california-faces-renewed-pressure-for-stricter-ai-laws-as-1-million-campaign-targets-technology-safety-rules/" },
   { d: "2026-12-29", place: "China and United States", title: "China's draft AI law would make companies liable for safety failures, while the U.S. has no single federal AI law", source: "Newsweek, via Yahoo News", url: "https://www.yahoo.com/news/politics/articles/china-takes-aim-ai-companies-165358173.html" },
   { d: "2026-12-28", place: "China", title: "Lawmakers start reviewing China's first national AI law, a draft of 81 articles with special rules for critical AI", source: "PANews, citing Xinhua", url: "https://panews.io/articles/01a2ba6a-d90c-7320-89d1-133fe54c0814" },
-  { d: "2026-12-28", place: "United States", title: "New state AI laws start on 1 January: safety plans in Illinois and New York, notices in Colorado, a chatbot toy ban in California", source: "AP, via The Business Journal", url: "https://thebusinessjournal.com/california-new-laws-2027/" },
 ];

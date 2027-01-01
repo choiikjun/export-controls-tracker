@@ -9,7 +9,7 @@
     url     the address of the story
   Set NEWS_UPDATED to the time of the refresh, in Sydney time.
 */
-const NEWS_UPDATED = "1 January 2027, 2 pm Sydney time";
+const NEWS_UPDATED = "2 January 2027, 11 am Sydney time";
 
 const NEWS = [
   {
@@ -31,15 +31,15 @@ const NEWS = [
     url: "https://focustaiwan.tw/politics/202612310005"
   },
   {
-    title: "Chinese state media say U.S. chip limits will speed up self-reliance",
-    sum: "The People's Daily and the Global Times argue the new controls will push China to develop its own advanced chips, and may hurt the U.S. AI industry.",
-    source: "Seoul Economic Daily", date: "2027-01-01", place: ["China", "United States"], ind: ["Semiconductor", "IT"],
-    url: "https://en.sedaily.com/world/2027/01/01/chinese-state-media-slam-us-chip-curbs-vow-self-reliance"
+    title: "China vows to respond to a U.S. law that bans Chinese cars",
+    sum: "The Connected Vehicle Security Act, signed on 30 December, blocks vehicles and related technology tied to China, Russia, Iran or North Korea through 2042. Beijing has not said what it will do.",
+    source: "ANI, via The Tribune", date: "2027-01-01", place: ["China", "United States"], ind: ["IT"],
+    url: "https://www.tribuneindia.com/news/world/chinas-commerce-ministry-warns-of-retaliation-after-us-signs-15-year-ban-on-chinese-cars/amp/?utm=relatedarticles"
   },
   {
-    title: "U.S. chip bill would also reach suppliers in the Netherlands, Japan and South Korea",
-    sum: "Allies would get 150 days to match the new limits. Dutch maker ASML could have to stop selling or servicing some older machines in China, and Japan's Tokyo Electron could lose sales.",
-    source: "AP, via PBS News", date: "2026-12-28", place: ["United States", "Netherlands", "Japan", "South Korea"], ind: ["Semiconductor"],
-    url: "https://www.pbs.org/newshour/world/what-to-know-about-how-new-u-s-chip-export-controls-may-affect-china-and-the-world"
+    title: "Chinese chipmakers still rely on foreign machines as U.S. limits approach",
+    sum: "Company records show heavy use of Dutch and Japanese equipment and service engineers. The chip bill gives Washington 150 days, which can be extended, to restrict that equipment.",
+    source: "Reuters, via Business Standard", date: "2027-01-01", place: ["China", "Netherlands", "Japan", "United States"], ind: ["Semiconductor"],
+    url: "https://www.business-standard.com/world-news/china-s-chip-industry-remains-reliant-on-foreign-equipment-as-us-curbs-loom-127010100163_1.html"
   }
 ];
